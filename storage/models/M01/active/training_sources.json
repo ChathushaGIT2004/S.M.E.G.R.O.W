@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "id": "sri_lanka_events_2006_2026",
+      "name": "Sri Lanka Temporal Events 2006-2026",
+      "file": "raw/sri_lanka_events_2006_2026.xlsx",
+      "rows_loaded": 6438,
+      "date_start": "2006-01-01",
+      "date_end": "2026-12-31"
+    }
+  ]
+}

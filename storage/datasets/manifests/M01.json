@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "model": "MODEL_1_TEMPORAL_EVENT",
+  "description": "All enabled event-source datasets are combined when Model 1 is rebuilt.",
+  "datasets": [
+    {
+      "id": "sri_lanka_events_2006_2026",
+      "name": "Sri Lanka Temporal Events 2006-2026",
+      "file": "raw/sri_lanka_events_2006_2026.xlsx",
+      "type": "excel",
+      "sheet": "Events",
+      "enabled": true,
+      "defaults": {},
+      "column_map": {}
+    }
+  ]
+}

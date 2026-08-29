@@ -1,0 +1,14 @@
+postgresql://neondb_owner:npg_GeoJs1jRg9iX@ep-small-hill-aolegcf2.c-2.ap-southeast-1.aws.neon.tech/neondb?sslmode=require
+
+
+
+Host
+ep-small-hill-aolegcf2.c-2.ap-southeast-1.aws.neon.tech
+Database
+neondb
+Role
+neondb_owner
+Password
+************
+Pooler host
+ep-small-hill-aolegcf2-pooler.c-2.ap-southeast-1.aws.neon.tech

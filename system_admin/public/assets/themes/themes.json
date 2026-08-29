@@ -1,0 +1,72 @@
+{
+  "defaultTheme": "darkblue",
+  "themeOrder": [
+    "darkblue",
+    "black",
+    "white",
+    "olive",
+    "forest",
+    "teal",
+    "purple",
+    "burgundy",
+    "charcoal",
+    "ivory"
+  ],
+  "themes": {
+    "darkblue": {
+      "name": "Dark Blue Glass",
+      "icon": "\u25d0",
+      "css": "/assets/themes/dark-blue.css",
+      "colorScheme": "dark"
+    },
+    "black": {
+      "name": "Black Glass",
+      "icon": "\u25cf",
+      "css": "/assets/themes/black-glass.css",
+      "colorScheme": "dark"
+    },
+    "white": {
+      "name": "White Glass",
+      "icon": "\u25cb",
+      "css": "/assets/themes/white-glass.css",
+      "colorScheme": "light"
+    } ,
+     "forest": {
+      "name": "forest",
+      "icon": "\u25cb",
+      "css": "/assets/themes/forest.css",
+      "colorScheme": "light"
+    }
+    ,
+     "teal": {
+      "name": "teal",
+      "icon": "\u25cb",
+      "css": "/assets/themes/teal.css",
+      "colorScheme": "light"
+    } ,
+     "purple": {
+      "name": "purple",
+      "icon": "\u25cb",
+      "css": "/assets/themes/purple.css",
+      "colorScheme": "light"
+    } ,
+     "burgundy": {
+      "name": "burgundy",
+      "icon": "\u25cb",
+      "css": "/assets/themes/burgundy.css",
+      "colorScheme": "light"
+    } ,
+     "charcoal": {
+      "name": "charcoal",
+      "icon": "\u25cb",
+      "css": "/assets/themes/charcoal.css",
+      "colorScheme": "light"
+    } ,
+     "ivory": {
+      "name": "ivory",
+      "icon": "\u25cb",
+      "css": "/assets/themes/ivory.css",
+      "colorScheme": "light"
+    }  
+  }
+}

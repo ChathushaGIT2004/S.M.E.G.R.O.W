@@ -1,0 +1,62 @@
+{
+  "M01": {
+    "name": "Temporal Context Model",
+    "package": "ml.models.forecasting.m01_temporal_context"
+  },
+  "M02": {
+    "name": "Global Sales Baseline Model",
+    "package": "ml.models.forecasting.m02_global_sales_baseline"
+  },
+  "M03": {
+    "name": "Peer Business Forecast Model",
+    "package": "ml.models.forecasting.m03_peer_business_forecast"
+  },
+  "M04": {
+    "name": "Peer Product Forecast Model",
+    "package": "ml.models.forecasting.m04_peer_product_forecast"
+  },
+  "M05": {
+    "name": "Business Long-Term Forecast Model",
+    "package": "ml.models.forecasting.m05_business_long_term_forecast"
+  },
+  "M06": {
+    "name": "Business Short-Term Forecast Model",
+    "package": "ml.models.forecasting.m06_business_short_term_forecast"
+  },
+  "M07": {
+    "name": "Sales Ensemble Model",
+    "package": "ml.models.forecasting.m07_sales_ensemble"
+  },
+  "M08": {
+    "name": "Demand Forecast Model",
+    "package": "ml.models.forecasting.m08_demand_forecast"
+  },
+  "M09": {
+    "name": "Stock Recommendation Model",
+    "package": "ml.models.recommendations.m09_stock_recommendation"
+  },
+  "M10": {
+    "name": "Feedback Sentiment Model",
+    "package": "ml.models.customer_intelligence.m10_feedback_sentiment"
+  },
+  "M11": {
+    "name": "Customer Review Intelligence",
+    "package": "ml.models.customer_intelligence.m11_customer_review_intelligence"
+  },
+  "M12": {
+    "name": "Business Performance Model",
+    "package": "ml.models.business_intelligence.m12_business_performance"
+  },
+  "M13": {
+    "name": "External Risk Model",
+    "package": "ml.models.risk.m13_external_risk"
+  },
+  "M14": {
+    "name": "Expense Classification Model",
+    "package": "ml.models.finance.m14_expense_classification"
+  },
+  "M15": {
+    "name": "Financial Anomaly Detection Model",
+    "package": "ml.models.risk.m15_financial_anomaly"
+  }
+}

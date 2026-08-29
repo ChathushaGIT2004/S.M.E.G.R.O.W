@@ -1,0 +1,187 @@
+/* SMEGROW theme: purple
+   Loaded dynamically by assets/js/theme.js.
+*/
+
+html[data-theme="purple"] {
+  --theme-color-scheme: dark;
+  --bg: #120b1a;
+  --panel: rgba(39,22,57,.40);
+  --solid: rgba(49,27,70,.70);
+  --text: #f7efff;
+  --muted: #b7a3c7;
+  --line: rgba(187,135,230,.11);
+  --primary: #8e54d6;
+  --primary2: #b06ce8;
+  --accent: #c99af1;
+  --good: #73d0a0;
+  --warn: #e2ba69;
+  --bad: #ef8f9d;
+  --glass-bg: rgba(41,23,58,.30);
+  --glass-edge: rgba(194,145,234,.14);
+  --glass-shadow: 0 18px 44px rgba(13,4,22,.34);
+  --glass-inner: inset 0 1px 0 rgba(237,216,255,.07);
+  --sidebar-bg: rgba(28,14,40,.70);
+  --sidebar-border: rgba(194,145,234,.12);
+  --sidebar-text: #f7efff;
+  --input-bg: rgba(142,84,214,.05);
+  --input-border: rgba(194,145,234,.10);
+  --focus-ring: rgba(142,84,214,.15);
+  --primary-button: linear-gradient(135deg,#7440bd,#a35adf);
+  --primary-button-text: #ffffff;
+  --auth-hero-bg: rgba(26,12,38,.74);
+  --nav-active-bg: rgba(142,84,214,.14);
+  --nav-active-border: rgba(194,145,234,.15);
+  --nav-active-text: #ffffff;
+  --nav-hover-bg: rgba(255,255,255,.035);
+  --table-head-bg: rgba(47,27,65,.46);
+}
+
+html[data-theme="purple"],
+html[data-theme="purple"] body {
+  color-scheme: var(--theme-color-scheme);
+}
+
+html[data-theme="purple"] body {
+  background:
+    radial-gradient(circle at 14% 10%, rgba(135,70,205,.18), transparent 28%),
+    radial-gradient(circle at 86% 16%, rgba(174,94,226,.12), transparent 28%),
+    radial-gradient(circle at 64% 88%, rgba(88,45,127,.10), transparent 30%),
+    linear-gradient(145deg,#120b1a,#1d1029 50%,#2b173d) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="purple"] .card,
+html[data-theme="purple"] .topbar,
+html[data-theme="purple"] .modal,
+html[data-theme="purple"] .auth-card,
+html[data-theme="purple"] .filters,
+html[data-theme="purple"] .table-wrap,
+html[data-theme="purple"] .tabs,
+html[data-theme="purple"] .quick,
+html[data-theme="purple"] .metric-list > div,
+html[data-theme="purple"] .note,
+html[data-theme="purple"] .glass-soft,
+html[data-theme="purple"] .business-chip,
+html[data-theme="purple"] .profile {
+  background: var(--glass-bg) !important;
+  border-color: var(--glass-edge) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+  backdrop-filter: blur(24px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(130%) !important;
+}
+
+html[data-theme="purple"] .sidebar {
+  background: var(--sidebar-bg) !important;
+  border-color: var(--sidebar-border) !important;
+  color: var(--sidebar-text) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+}
+
+html[data-theme="purple"] .sidebar .brand,
+html[data-theme="purple"] .sidebar .nav a,
+html[data-theme="purple"] .sidebar .side-link {
+  color: var(--sidebar-text) !important;
+}
+
+html[data-theme="purple"] .nav a.active {
+  background: var(--nav-active-bg) !important;
+  border-color: var(--nav-active-border) !important;
+  color: var(--nav-active-text) !important;
+}
+
+html[data-theme="purple"] .nav a:hover {
+  background: var(--nav-hover-bg) !important;
+  transform: none !important;
+}
+
+html[data-theme="purple"] input,
+html[data-theme="purple"] select,
+html[data-theme="purple"] textarea,
+html[data-theme="purple"] .secondary,
+html[data-theme="purple"] .ghost,
+html[data-theme="purple"] .icon-btn {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="purple"] input:focus,
+html[data-theme="purple"] select:focus,
+html[data-theme="purple"] textarea:focus {
+  transform: none !important;
+  box-shadow: 0 0 0 3px var(--focus-ring), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+
+html[data-theme="purple"] .primary {
+  background: var(--primary-button) !important;
+  color: var(--primary-button-text) !important;
+  border-color: transparent !important;
+}
+
+html[data-theme="purple"] .auth-hero {
+  background: var(--auth-hero-bg) !important;
+  border-color: var(--glass-edge) !important;
+}
+
+html[data-theme="purple"] .auth-action.secondary {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="purple"] .data-table th {
+  background: var(--table-head-bg) !important;
+  color: var(--muted) !important;
+}
+
+html[data-theme="purple"] .data-table td {
+  color: var(--text) !important;
+}
+
+html[data-theme="purple"] .data-table tr:hover td {
+  background: transparent !important;
+}
+
+html[data-theme="purple"] .page-head p,
+html[data-theme="purple"] .section-head p,
+html[data-theme="purple"] .kpi span,
+html[data-theme="purple"] .kpi small,
+html[data-theme="purple"] .muted,
+html[data-theme="purple"] label {
+  color: var(--muted) !important;
+}
+
+html[data-theme="purple"] .eyebrow {
+  color: var(--accent) !important;
+}
+
+html[data-theme="purple"] .logo-mark {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="purple"] .logo-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+html[data-theme="purple"] .card:hover,
+html[data-theme="purple"] .quick:hover,
+html[data-theme="purple"] .primary:hover,
+html[data-theme="purple"] .secondary:hover,
+html[data-theme="purple"] .ghost:hover,
+html[data-theme="purple"] .icon-btn:hover,
+html[data-theme="purple"] .profile:hover,
+html[data-theme="purple"] .auth-action:hover,
+html[data-theme="purple"] .auth-role-card:hover,
+html[data-theme="purple"] .side-link:hover {
+  transform: none !important;
+  filter: none !important;
+}
+
+html[data-theme="purple"] .pill,
+html[data-theme="purple"] .status {
+  border-color: var(--glass-edge) !important;
+}

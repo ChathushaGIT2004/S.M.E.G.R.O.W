@@ -1,0 +1,29 @@
+{
+  "algorithm": "ExtraTrees",
+  "target_col": "daily_quantity",
+  "prefix": "quantity",
+  "lags": [
+    1,
+    2,
+    3,
+    7,
+    14,
+    28
+  ],
+  "rolls": [
+    7,
+    14,
+    28
+  ],
+  "metrics": {
+    "mae": 0.06995506535947713,
+    "rmse": 0.22891802960717228,
+    "wape": 1.1892361111111112
+  },
+  "quality": 0.05,
+  "training_rows": 337,
+  "training_data_until": "2026-08-08",
+  "trained_at_utc": "2026-08-25T21:02:33.781659+00:00",
+  "model_name": "SMEGROW Local Product Demand Model",
+  "model_version": "1.0.0"
+}

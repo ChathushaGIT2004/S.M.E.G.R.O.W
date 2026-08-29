@@ -1,0 +1,2102 @@
+{
+  "version": 1,
+  "feature_tags": [
+    {
+      "key": "sales",
+      "label": "Sales",
+      "category": "Operations",
+      "value_type": "boolean",
+      "default": true,
+      "active": true,
+      "locked": false,
+      "description": "Sales documents, invoicing and transaction workflows."
+    },
+    {
+      "key": "inventory",
+      "label": "Inventory",
+      "category": "Operations",
+      "value_type": "boolean",
+      "default": true,
+      "active": true,
+      "locked": false,
+      "description": "Inventory items, stock levels and stock movement workflows."
+    },
+    {
+      "key": "customers",
+      "label": "Customers",
+      "category": "CRM",
+      "value_type": "boolean",
+      "default": true,
+      "active": true,
+      "locked": false,
+      "description": "Customer records and CRM customer functions."
+    },
+    {
+      "key": "suppliers",
+      "label": "Suppliers",
+      "category": "Procurement",
+      "value_type": "boolean",
+      "default": true,
+      "active": true,
+      "locked": false,
+      "description": "Supplier and procurement-related functions."
+    },
+    {
+      "key": "crm",
+      "label": "CRM",
+      "category": "CRM",
+      "value_type": "boolean",
+      "default": true,
+      "active": true,
+      "locked": false,
+      "description": "Customer relationship and feedback functionality."
+    },
+    {
+      "key": "expenses",
+      "label": "Expenses",
+      "category": "Finance",
+      "value_type": "boolean",
+      "default": true,
+      "active": true,
+      "locked": false,
+      "description": "Business expense recording and management."
+    },
+    {
+      "key": "accounting",
+      "label": "Accounting",
+      "category": "Finance",
+      "value_type": "boolean",
+      "default": true,
+      "active": true,
+      "locked": false,
+      "description": "Journals, ledger accounts and accounting reports."
+    },
+    {
+      "key": "reports",
+      "label": "Reports",
+      "category": "Reporting",
+      "value_type": "boolean",
+      "default": true,
+      "active": true,
+      "locked": false,
+      "description": "Operational and financial report generation/export."
+    },
+    {
+      "key": "payroll",
+      "label": "Payroll",
+      "category": "HR",
+      "value_type": "boolean",
+      "default": false,
+      "active": true,
+      "locked": false,
+      "description": "Employee payroll functionality."
+    },
+    {
+      "key": "tax",
+      "label": "Tax",
+      "category": "Finance",
+      "value_type": "boolean",
+      "default": false,
+      "active": true,
+      "locked": false,
+      "description": "Tax configuration, calculation and tax records."
+    },
+    {
+      "key": "analytics",
+      "label": "Analytics",
+      "category": "AI & Analytics",
+      "value_type": "boolean",
+      "default": false,
+      "active": true,
+      "locked": false,
+      "description": "Business analytics dashboards and trend endpoints."
+    },
+    {
+      "key": "on_demand_ai",
+      "label": "On-demand AI",
+      "category": "AI & Analytics",
+      "value_type": "boolean",
+      "default": false,
+      "active": true,
+      "locked": false,
+      "description": "On-demand AI insight and forecasting actions."
+    },
+    {
+      "key": "max_users",
+      "label": "Maximum Users",
+      "category": "Limits",
+      "value_type": "number",
+      "default": 3,
+      "active": true,
+      "locked": false,
+      "description": "Maximum active business users allowed by the subscription plan."
+    },
+    {
+      "key": "max_inventory_items",
+      "label": "Maximum Inventory Items",
+      "category": "Limits",
+      "value_type": "number",
+      "default": 500,
+      "active": true,
+      "locked": false,
+      "description": "Maximum inventory items allowed by the subscription plan."
+    },
+    {
+      "key": "max_customers",
+      "label": "Maximum Customers",
+      "category": "Limits",
+      "value_type": "number",
+      "default": 1000,
+      "active": true,
+      "locked": false,
+      "description": "Maximum customer records allowed by the subscription plan."
+    }
+  ],
+  "ai_tags": [
+    {
+      "key": "MODEL_2",
+      "label": "Global Multi-Category Sales Pattern",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M02 · Ridge sales baseline trained across the 12 canonical SME business categories."
+    },
+    {
+      "key": "MODEL_3",
+      "label": "Peer Business Sales Pattern",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M03 · Uses similar-business historical patterns for forecasting context."
+    },
+    {
+      "key": "MODEL_4",
+      "label": "Peer Product Sales Pattern",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M04 · Uses matched product patterns from peer businesses."
+    },
+    {
+      "key": "MODEL_5",
+      "label": "Business Long-Term Forecast",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M05 · Long-history business-specific sales forecasting."
+    },
+    {
+      "key": "MODEL_6",
+      "label": "Business Short-Term Forecast",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M06 · Recent-history business-specific sales forecasting."
+    },
+    {
+      "key": "MODEL_7",
+      "label": "Sales Forecast Ensemble",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M07 · Combines available sales forecasting signals."
+    },
+    {
+      "key": "MODEL_8",
+      "label": "Demand Forecast",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M08 · Inventory/product demand forecasting."
+    },
+    {
+      "key": "MODEL_9",
+      "label": "Stock Recommendation",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M09 · Stock ordering recommendation logic."
+    },
+    {
+      "key": "MODEL_10",
+      "label": "Feedback Sentiment",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M10 · Customer feedback sentiment classification."
+    },
+    {
+      "key": "MODEL_11",
+      "label": "Customer Review Intelligence",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M11 · Review interpretation and customer feedback insights."
+    },
+    {
+      "key": "MODEL_12",
+      "label": "Business Performance Score",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M12 · Business performance assessment and scoring."
+    },
+    {
+      "key": "MODEL_13",
+      "label": "External Risk Analysis",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M13 · External/contextual business risk analysis."
+    },
+    {
+      "key": "MODEL_14",
+      "label": "Expense Classification",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M14 · Automatic expense-category classification."
+    },
+    {
+      "key": "MODEL_15",
+      "label": "Financial Anomaly Detection",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M15 · Detects unusual financial activity."
+    },
+    {
+      "key": "MODEL_16",
+      "label": "Supplier Lead-Time Prediction",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M16 · Estimates supplier delivery lead time."
+    },
+    {
+      "key": "MODEL_17",
+      "label": "Dynamic Reorder Point",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M17 · Calculates dynamic reorder recommendations."
+    },
+    {
+      "key": "MODEL_18",
+      "label": "Inventory Movement Insight",
+      "group": "MODEL",
+      "category": "AI Models",
+      "active": true,
+      "locked": false,
+      "description": "M18 · Slow/dead/fast-moving inventory analysis."
+    },
+    {
+      "key": "SALES_FORECAST",
+      "label": "Sales Forecast",
+      "group": "INSIGHT",
+      "category": "AI Insights",
+      "active": true,
+      "locked": false,
+      "description": ""
+    },
+    {
+      "key": "DEMAND_FORECAST",
+      "label": "Demand Forecast",
+      "group": "INSIGHT",
+      "category": "AI Insights",
+      "active": true,
+      "locked": false,
+      "description": ""
+    },
+    {
+      "key": "STOCK_RECOMMENDATION",
+      "label": "Stock Recommendation",
+      "group": "INSIGHT",
+      "category": "AI Insights",
+      "active": true,
+      "locked": false,
+      "description": ""
+    },
+    {
+      "key": "BUSINESS_SCORE",
+      "label": "Business Score",
+      "group": "INSIGHT",
+      "category": "AI Insights",
+      "active": true,
+      "locked": false,
+      "description": ""
+    },
+    {
+      "key": "FEEDBACK_SENTIMENT",
+      "label": "Feedback Sentiment",
+      "group": "INSIGHT",
+      "category": "AI Insights",
+      "active": true,
+      "locked": false,
+      "description": ""
+    },
+    {
+      "key": "EXTERNAL_RISK",
+      "label": "External Risk",
+      "group": "INSIGHT",
+      "category": "AI Insights",
+      "active": true,
+      "locked": false,
+      "description": ""
+    },
+    {
+      "key": "FINANCIAL_ANOMALY",
+      "label": "Financial Anomaly",
+      "group": "INSIGHT",
+      "category": "AI Insights",
+      "active": true,
+      "locked": false,
+      "description": ""
+    },
+    {
+      "key": "EXPENSE_CLASSIFICATION",
+      "label": "Expense Classification",
+      "group": "INSIGHT",
+      "category": "AI Insights",
+      "active": true,
+      "locked": false,
+      "description": ""
+    },
+    {
+      "key": "SUPPLIER_LEAD_TIME",
+      "label": "Supplier Lead Time",
+      "group": "INSIGHT",
+      "category": "AI Insights",
+      "active": true,
+      "locked": false,
+      "description": ""
+    },
+    {
+      "key": "SLOW_DEAD_STOCK",
+      "label": "Slow Dead Stock",
+      "group": "INSIGHT",
+      "category": "AI Insights",
+      "active": true,
+      "locked": false,
+      "description": ""
+    }
+  ],
+  "permission_tags": [
+    {
+      "key": "ACCOUNTING_CONFIRM",
+      "label": "Accounting Confirm",
+      "category": "Accounting",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ACCOUNTING_CREATE",
+      "label": "Accounting Create",
+      "category": "Accounting",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ACCOUNTING_READ",
+      "label": "Accounting Read",
+      "category": "Accounting",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ACCOUNTING_REJECT",
+      "label": "Accounting Reject",
+      "category": "Accounting",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ACCOUNTING_UPDATE",
+      "label": "Accounting Update",
+      "category": "Accounting",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ACTIVITY_LOGS_READ",
+      "label": "Activity Logs Read",
+      "category": "Audit",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "AI_FORECASTING_CREATE",
+      "label": "AI Forecasting Create",
+      "category": "AI & Analytics",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "AI_INSIGHTS_READ",
+      "label": "AI Insights Read",
+      "category": "AI & Analytics",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ANALYTICS_READ",
+      "label": "Analytics Read",
+      "category": "AI & Analytics",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ASSETS_CREATE",
+      "label": "Assets Create",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ASSETS_DEPRECIATE",
+      "label": "Assets Depreciate",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ASSETS_DISPOSE",
+      "label": "Assets Dispose",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ASSETS_READ",
+      "label": "Assets Read",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ASSETS_UPDATE",
+      "label": "Assets Update",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "BACKUP_CREATE",
+      "label": "Backup Create",
+      "category": "Other",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "BACKUP_DELETE",
+      "label": "Backup Delete",
+      "category": "Other",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "BACKUP_UPDATE",
+      "label": "Backup Update",
+      "category": "Other",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "BUSINESS_ADMIN_CREATE",
+      "label": "Business Admin Create",
+      "category": "Business Admin",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "BUSINESS_ADMIN_DELETE",
+      "label": "Business Admin Delete",
+      "category": "Business Admin",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "BUSINESS_ADMIN_READ",
+      "label": "Business Admin Read",
+      "category": "Business Admin",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "BUSINESS_ADMIN_UPDATE",
+      "label": "Business Admin Update",
+      "category": "Business Admin",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "BUSINESS_DELETE",
+      "label": "Business Delete",
+      "category": "Business",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "BUSINESS_READ",
+      "label": "Business Read",
+      "category": "Business",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "BUSINESS_UPDATE",
+      "label": "Business Update",
+      "category": "Business",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "CAPITAL_CREATE",
+      "label": "Capital Create",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "CAPITAL_READ",
+      "label": "Capital Read",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "CRM_CREATE",
+      "label": "CRM Create",
+      "category": "CRM",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "CRM_READ",
+      "label": "CRM Read",
+      "category": "CRM",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "CRM_UPDATE",
+      "label": "CRM Update",
+      "category": "CRM",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "CUSTOMERS_CREATE",
+      "label": "Customers Create",
+      "category": "CRM",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "CUSTOMERS_DELETE",
+      "label": "Customers Delete",
+      "category": "CRM",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "CUSTOMERS_READ",
+      "label": "Customers Read",
+      "category": "CRM",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "CUSTOMERS_UPDATE",
+      "label": "Customers Update",
+      "category": "CRM",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "EMPLOYEE_REQUESTS_READ",
+      "label": "Employee Requests Read",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "EMPLOYEE_REQUESTS_REVIEW",
+      "label": "Employee Requests Review",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "EXPENSES_APPROVE",
+      "label": "Expenses Approve",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "EXPENSES_CREATE",
+      "label": "Expenses Create",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "EXPENSES_DELETE",
+      "label": "Expenses Delete",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "EXPENSES_PAY",
+      "label": "Expenses Pay",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "EXPENSES_READ",
+      "label": "Expenses Read",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "EXPENSES_UPDATE",
+      "label": "Expenses Update",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "FEEDBACKS_READ",
+      "label": "Feedbacks Read",
+      "category": "CRM",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "FINANCIAL_TRANSACTIONS_CREATE",
+      "label": "Financial Transactions Create",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "FINANCIAL_TRANSACTIONS_READ",
+      "label": "Financial Transactions Read",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "FINANCIAL_TRANSACTIONS_REVERSE",
+      "label": "Financial Transactions Reverse",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "HR_CONFIG_READ",
+      "label": "Hr Config Read",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE"
+      ],
+      "description": ""
+    },
+    {
+      "key": "HR_EMPLOYEES_READ",
+      "label": "Hr Employees Read",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "HR_EMPLOYEES_SELF_READ",
+      "label": "Hr Employees Self Read",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE"
+      ],
+      "description": ""
+    },
+    {
+      "key": "HR_PAYROLL_READ",
+      "label": "Hr Payroll Read",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "HR_PAYROLL_SELF_READ",
+      "label": "Hr Payroll Self Read",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE"
+      ],
+      "description": ""
+    },
+    {
+      "key": "HR_REQUESTS_CREATE",
+      "label": "Hr Requests Create",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE"
+      ],
+      "description": ""
+    },
+    {
+      "key": "HR_REQUESTS_DELETE",
+      "label": "Hr Requests Delete",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE"
+      ],
+      "description": ""
+    },
+    {
+      "key": "HR_REQUESTS_READ",
+      "label": "Hr Requests Read",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE"
+      ],
+      "description": ""
+    },
+    {
+      "key": "HR_REQUESTS_REVIEW",
+      "label": "Hr Requests Review",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE"
+      ],
+      "description": ""
+    },
+    {
+      "key": "HR_REQUESTS_UPDATE",
+      "label": "Hr Requests Update",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE"
+      ],
+      "description": ""
+    },
+    {
+      "key": "INVENTORIES_CREATE",
+      "label": "Inventories Create",
+      "category": "Inventory",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "INVENTORIES_DELETE",
+      "label": "Inventories Delete",
+      "category": "Inventory",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "INVENTORIES_READ",
+      "label": "Inventories Read",
+      "category": "Inventory",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "INVENTORIES_UPDATE",
+      "label": "Inventories Update",
+      "category": "Inventory",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "LOANS_CREATE",
+      "label": "Loans Create",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "LOANS_PAY",
+      "label": "Loans Pay",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "LOANS_READ",
+      "label": "Loans Read",
+      "category": "Finance",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "MY_ACCOUNT_CREATE",
+      "label": "My Account Create",
+      "category": "Personal",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "MY_ACCOUNT_DELETE",
+      "label": "My Account Delete",
+      "category": "Personal",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "MY_ACCOUNT_READ",
+      "label": "My Account Read",
+      "category": "Personal",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "MY_ACCOUNT_UPDATE",
+      "label": "My Account Update",
+      "category": "Personal",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "NOTIFICATIONS_READ",
+      "label": "Notifications Read",
+      "category": "Notifications",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "NOTIFICATIONS_UPDATE",
+      "label": "Notifications Update",
+      "category": "Notifications",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "PAYROLLS_APPROVE",
+      "label": "Payrolls Approve",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "PAYROLLS_CREATE",
+      "label": "Payrolls Create",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "PAYROLLS_PAY",
+      "label": "Payrolls Pay",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "PAYROLLS_READ",
+      "label": "Payrolls Read",
+      "category": "HR & Payroll",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "REPORTS_CREATE",
+      "label": "Reports Create",
+      "category": "Reporting",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "REPORTS_READ",
+      "label": "Reports Read",
+      "category": "Reporting",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SALES_DOCUMENTS_CANCEL",
+      "label": "Sales Documents Cancel",
+      "category": "Sales",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SALES_DOCUMENTS_CREATE",
+      "label": "Sales Documents Create",
+      "category": "Sales",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SALES_DOCUMENTS_DELETE",
+      "label": "Sales Documents Delete",
+      "category": "Sales",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SALES_DOCUMENTS_ISSUE",
+      "label": "Sales Documents Issue",
+      "category": "Sales",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SALES_DOCUMENTS_PAYMENT",
+      "label": "Sales Documents Payment",
+      "category": "Sales",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SALES_DOCUMENTS_READ",
+      "label": "Sales Documents Read",
+      "category": "Sales",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SALES_DOCUMENTS_UPDATE",
+      "label": "Sales Documents Update",
+      "category": "Sales",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SECURITY_CREATE",
+      "label": "Security Create",
+      "category": "Other",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "SECURITY_DELETE",
+      "label": "Security Delete",
+      "category": "Other",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "SECURITY_UPDATE",
+      "label": "Security Update",
+      "category": "Other",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "STOCK_MOVEMENTS_CREATE",
+      "label": "Stock Movements Create",
+      "category": "Inventory",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "STOCK_MOVEMENTS_READ",
+      "label": "Stock Movements Read",
+      "category": "Inventory",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SUBSCRIPTIONS_CANCEL",
+      "label": "Subscriptions Cancel",
+      "category": "Other",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "SUBSCRIPTIONS_CREATE",
+      "label": "Subscriptions Create",
+      "category": "Other",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "SUBSCRIPTIONS_UPDATE",
+      "label": "Subscriptions Update",
+      "category": "Other",
+      "active": true,
+      "locked": true,
+      "roles": [],
+      "description": "Owner-only security capability."
+    },
+    {
+      "key": "SUPPLIERS_CREATE",
+      "label": "Suppliers Create",
+      "category": "Procurement",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SUPPLIERS_READ",
+      "label": "Suppliers Read",
+      "category": "Procurement",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SUPPLIERS_UPDATE",
+      "label": "Suppliers Update",
+      "category": "Procurement",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "TAXES_CREATE",
+      "label": "Taxes Create",
+      "category": "Tax",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "TAXES_DELETE",
+      "label": "Taxes Delete",
+      "category": "Tax",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "TAXES_READ",
+      "label": "Taxes Read",
+      "category": "Tax",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "TAXES_UPDATE",
+      "label": "Taxes Update",
+      "category": "Tax",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "TAX_PAYMENT_RECORDS_PAY",
+      "label": "Tax Payment Records Pay",
+      "category": "Tax",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "PARTNER"
+      ],
+      "description": ""
+    },
+    {
+      "key": "TAX_PAYMENT_RECORDS_READ",
+      "label": "Tax Payment Records Read",
+      "category": "Tax",
+      "active": true,
+      "locked": false,
+      "roles": [
+        "EMPLOYEE",
+        "PARTNER"
+      ],
+      "description": ""
+    }
+  ],
+  "role_tags": [
+    {
+      "key": "OWNER",
+      "label": "Owner",
+      "category": "Core Role",
+      "active": true,
+      "locked": true,
+      "description": "Business ownership role with full access."
+    },
+    {
+      "key": "PARTNER",
+      "label": "Partner",
+      "category": "Core Role",
+      "active": true,
+      "locked": true,
+      "description": "Business partner role configured through partner permission profiles."
+    },
+    {
+      "key": "EMPLOYEE",
+      "label": "Employee",
+      "category": "Core Role",
+      "active": true,
+      "locked": true,
+      "description": "Employee role configured through employee permission profiles."
+    }
+  ],
+  "role_profiles": [
+    {
+      "key": "BASIC",
+      "label": "Basic",
+      "role": "EMPLOYEE",
+      "category": "Role Profile",
+      "active": true,
+      "locked": false,
+      "permissions": [
+        "HR_CONFIG_READ",
+        "HR_EMPLOYEES_SELF_READ",
+        "HR_PAYROLL_SELF_READ",
+        "HR_REQUESTS_CREATE",
+        "HR_REQUESTS_DELETE",
+        "HR_REQUESTS_READ",
+        "HR_REQUESTS_UPDATE",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "REPORTS_READ"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SALES",
+      "label": "Sales",
+      "role": "EMPLOYEE",
+      "category": "Role Profile",
+      "active": true,
+      "locked": false,
+      "permissions": [
+        "CRM_CREATE",
+        "CRM_READ",
+        "CUSTOMERS_CREATE",
+        "CUSTOMERS_READ",
+        "CUSTOMERS_UPDATE",
+        "HR_CONFIG_READ",
+        "HR_EMPLOYEES_SELF_READ",
+        "HR_PAYROLL_SELF_READ",
+        "HR_REQUESTS_CREATE",
+        "HR_REQUESTS_DELETE",
+        "HR_REQUESTS_READ",
+        "HR_REQUESTS_UPDATE",
+        "INVENTORIES_READ",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "REPORTS_READ",
+        "SALES_DOCUMENTS_CREATE",
+        "SALES_DOCUMENTS_ISSUE",
+        "SALES_DOCUMENTS_READ",
+        "SALES_DOCUMENTS_UPDATE"
+      ],
+      "description": ""
+    },
+    {
+      "key": "INVENTORY",
+      "label": "Inventory",
+      "role": "EMPLOYEE",
+      "category": "Role Profile",
+      "active": true,
+      "locked": false,
+      "permissions": [
+        "HR_CONFIG_READ",
+        "HR_EMPLOYEES_SELF_READ",
+        "HR_PAYROLL_SELF_READ",
+        "HR_REQUESTS_CREATE",
+        "HR_REQUESTS_DELETE",
+        "HR_REQUESTS_READ",
+        "HR_REQUESTS_UPDATE",
+        "INVENTORIES_CREATE",
+        "INVENTORIES_READ",
+        "INVENTORIES_UPDATE",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "REPORTS_READ",
+        "STOCK_MOVEMENTS_CREATE",
+        "STOCK_MOVEMENTS_READ",
+        "SUPPLIERS_READ"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SALES_INVENTORY",
+      "label": "Sales Inventory",
+      "role": "EMPLOYEE",
+      "category": "Role Profile",
+      "active": true,
+      "locked": false,
+      "permissions": [
+        "CRM_CREATE",
+        "CRM_READ",
+        "CUSTOMERS_CREATE",
+        "CUSTOMERS_READ",
+        "CUSTOMERS_UPDATE",
+        "HR_CONFIG_READ",
+        "HR_EMPLOYEES_SELF_READ",
+        "HR_PAYROLL_SELF_READ",
+        "HR_REQUESTS_CREATE",
+        "HR_REQUESTS_DELETE",
+        "HR_REQUESTS_READ",
+        "HR_REQUESTS_UPDATE",
+        "INVENTORIES_CREATE",
+        "INVENTORIES_READ",
+        "INVENTORIES_UPDATE",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "REPORTS_READ",
+        "SALES_DOCUMENTS_CREATE",
+        "SALES_DOCUMENTS_ISSUE",
+        "SALES_DOCUMENTS_READ",
+        "SALES_DOCUMENTS_UPDATE",
+        "STOCK_MOVEMENTS_CREATE",
+        "STOCK_MOVEMENTS_READ",
+        "SUPPLIERS_READ"
+      ],
+      "description": ""
+    },
+    {
+      "key": "CASHIER",
+      "label": "Cashier",
+      "role": "EMPLOYEE",
+      "category": "Role Profile",
+      "active": true,
+      "locked": false,
+      "permissions": [
+        "CUSTOMERS_CREATE",
+        "CUSTOMERS_READ",
+        "HR_CONFIG_READ",
+        "HR_EMPLOYEES_SELF_READ",
+        "HR_PAYROLL_SELF_READ",
+        "HR_REQUESTS_CREATE",
+        "HR_REQUESTS_DELETE",
+        "HR_REQUESTS_READ",
+        "HR_REQUESTS_UPDATE",
+        "INVENTORIES_READ",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "REPORTS_READ",
+        "SALES_DOCUMENTS_CREATE",
+        "SALES_DOCUMENTS_ISSUE",
+        "SALES_DOCUMENTS_PAYMENT",
+        "SALES_DOCUMENTS_READ",
+        "SALES_DOCUMENTS_UPDATE"
+      ],
+      "description": ""
+    },
+    {
+      "key": "FINANCE_ASSISTANT",
+      "label": "Finance Assistant",
+      "role": "EMPLOYEE",
+      "category": "Role Profile",
+      "active": true,
+      "locked": false,
+      "permissions": [
+        "ACCOUNTING_READ",
+        "BUSINESS_READ",
+        "CUSTOMERS_READ",
+        "EXPENSES_CREATE",
+        "EXPENSES_READ",
+        "EXPENSES_UPDATE",
+        "FINANCIAL_TRANSACTIONS_READ",
+        "HR_CONFIG_READ",
+        "HR_EMPLOYEES_SELF_READ",
+        "HR_PAYROLL_SELF_READ",
+        "HR_REQUESTS_CREATE",
+        "HR_REQUESTS_DELETE",
+        "HR_REQUESTS_READ",
+        "HR_REQUESTS_UPDATE",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "REPORTS_READ",
+        "SALES_DOCUMENTS_READ",
+        "SUPPLIERS_READ"
+      ],
+      "description": ""
+    },
+    {
+      "key": "ACCOUNTANT",
+      "label": "Accountant",
+      "role": "EMPLOYEE",
+      "category": "Role Profile",
+      "active": true,
+      "locked": false,
+      "permissions": [
+        "ACCOUNTING_CONFIRM",
+        "ACCOUNTING_CREATE",
+        "ACCOUNTING_READ",
+        "ACCOUNTING_UPDATE",
+        "ASSETS_READ",
+        "BUSINESS_READ",
+        "CUSTOMERS_READ",
+        "EXPENSES_APPROVE",
+        "EXPENSES_CREATE",
+        "EXPENSES_PAY",
+        "EXPENSES_READ",
+        "EXPENSES_UPDATE",
+        "FINANCIAL_TRANSACTIONS_CREATE",
+        "FINANCIAL_TRANSACTIONS_READ",
+        "HR_CONFIG_READ",
+        "HR_EMPLOYEES_SELF_READ",
+        "HR_PAYROLL_SELF_READ",
+        "HR_REQUESTS_CREATE",
+        "HR_REQUESTS_DELETE",
+        "HR_REQUESTS_READ",
+        "HR_REQUESTS_UPDATE",
+        "INVENTORIES_READ",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "REPORTS_CREATE",
+        "REPORTS_READ",
+        "SALES_DOCUMENTS_PAYMENT",
+        "SALES_DOCUMENTS_READ",
+        "SUPPLIERS_READ",
+        "TAXES_READ",
+        "TAX_PAYMENT_RECORDS_READ"
+      ],
+      "description": ""
+    },
+    {
+      "key": "MANAGER",
+      "label": "Manager",
+      "role": "EMPLOYEE",
+      "category": "Role Profile",
+      "active": true,
+      "locked": false,
+      "permissions": [
+        "AI_INSIGHTS_READ",
+        "ANALYTICS_READ",
+        "BUSINESS_ADMIN_READ",
+        "BUSINESS_READ",
+        "CRM_CREATE",
+        "CRM_READ",
+        "CRM_UPDATE",
+        "CUSTOMERS_CREATE",
+        "CUSTOMERS_READ",
+        "CUSTOMERS_UPDATE",
+        "EXPENSES_CREATE",
+        "EXPENSES_READ",
+        "HR_CONFIG_READ",
+        "HR_EMPLOYEES_READ",
+        "HR_EMPLOYEES_SELF_READ",
+        "HR_PAYROLL_SELF_READ",
+        "HR_REQUESTS_CREATE",
+        "HR_REQUESTS_DELETE",
+        "HR_REQUESTS_READ",
+        "HR_REQUESTS_REVIEW",
+        "HR_REQUESTS_UPDATE",
+        "INVENTORIES_CREATE",
+        "INVENTORIES_READ",
+        "INVENTORIES_UPDATE",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "REPORTS_READ",
+        "SALES_DOCUMENTS_CREATE",
+        "SALES_DOCUMENTS_ISSUE",
+        "SALES_DOCUMENTS_READ",
+        "SALES_DOCUMENTS_UPDATE",
+        "SUPPLIERS_CREATE",
+        "SUPPLIERS_READ",
+        "SUPPLIERS_UPDATE"
+      ],
+      "description": ""
+    },
+    {
+      "key": "SUPERVISOR",
+      "label": "Supervisor",
+      "role": "EMPLOYEE",
+      "category": "Role Profile",
+      "active": true,
+      "locked": false,
+      "permissions": [
+        "ANALYTICS_READ",
+        "BUSINESS_ADMIN_READ",
+        "BUSINESS_READ",
+        "CRM_READ",
+        "CUSTOMERS_READ",
+        "HR_CONFIG_READ",
+        "HR_EMPLOYEES_READ",
+        "HR_EMPLOYEES_SELF_READ",
+        "HR_PAYROLL_SELF_READ",
+        "HR_REQUESTS_CREATE",
+        "HR_REQUESTS_DELETE",
+        "HR_REQUESTS_READ",
+        "HR_REQUESTS_REVIEW",
+        "HR_REQUESTS_UPDATE",
+        "INVENTORIES_READ",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "REPORTS_READ",
+        "SALES_DOCUMENTS_READ",
+        "SUPPLIERS_READ"
+      ],
+      "description": ""
+    },
+    {
+      "key": "CUSTOM",
+      "label": "Custom",
+      "role": "EMPLOYEE",
+      "category": "Role Profile",
+      "active": true,
+      "locked": true,
+      "permissions": [
+        "HR_CONFIG_READ",
+        "HR_EMPLOYEES_SELF_READ",
+        "HR_PAYROLL_SELF_READ",
+        "HR_REQUESTS_CREATE",
+        "HR_REQUESTS_DELETE",
+        "HR_REQUESTS_READ",
+        "HR_REQUESTS_UPDATE",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "REPORTS_READ"
+      ],
+      "description": ""
+    },
+    {
+      "key": "OPERATIONAL_PARTNER",
+      "label": "Operational Partner",
+      "role": "PARTNER",
+      "category": "Role Profile",
+      "active": true,
+      "locked": false,
+      "permissions": [
+        "AI_INSIGHTS_READ",
+        "ANALYTICS_READ",
+        "BUSINESS_ADMIN_READ",
+        "BUSINESS_READ",
+        "CRM_CREATE",
+        "CRM_READ",
+        "CRM_UPDATE",
+        "CUSTOMERS_CREATE",
+        "CUSTOMERS_DELETE",
+        "CUSTOMERS_READ",
+        "CUSTOMERS_UPDATE",
+        "EXPENSES_CREATE",
+        "EXPENSES_READ",
+        "HR_EMPLOYEES_READ",
+        "INVENTORIES_CREATE",
+        "INVENTORIES_DELETE",
+        "INVENTORIES_READ",
+        "INVENTORIES_UPDATE",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "REPORTS_READ",
+        "SALES_DOCUMENTS_CANCEL",
+        "SALES_DOCUMENTS_CREATE",
+        "SALES_DOCUMENTS_DELETE",
+        "SALES_DOCUMENTS_ISSUE",
+        "SALES_DOCUMENTS_PAYMENT",
+        "SALES_DOCUMENTS_READ",
+        "SALES_DOCUMENTS_UPDATE",
+        "STOCK_MOVEMENTS_CREATE",
+        "STOCK_MOVEMENTS_READ",
+        "SUPPLIERS_CREATE",
+        "SUPPLIERS_READ",
+        "SUPPLIERS_UPDATE"
+      ],
+      "description": ""
+    },
+    {
+      "key": "FINANCIAL_PARTNER",
+      "label": "Financial Partner",
+      "role": "PARTNER",
+      "category": "Role Profile",
+      "active": true,
+      "locked": false,
+      "permissions": [
+        "ACCOUNTING_CONFIRM",
+        "ACCOUNTING_CREATE",
+        "ACCOUNTING_READ",
+        "ACCOUNTING_REJECT",
+        "ACCOUNTING_UPDATE",
+        "AI_INSIGHTS_READ",
+        "ANALYTICS_READ",
+        "ASSETS_CREATE",
+        "ASSETS_DEPRECIATE",
+        "ASSETS_DISPOSE",
+        "ASSETS_READ",
+        "ASSETS_UPDATE",
+        "BUSINESS_ADMIN_READ",
+        "BUSINESS_READ",
+        "CAPITAL_READ",
+        "CUSTOMERS_READ",
+        "EXPENSES_APPROVE",
+        "EXPENSES_CREATE",
+        "EXPENSES_PAY",
+        "EXPENSES_READ",
+        "EXPENSES_UPDATE",
+        "FINANCIAL_TRANSACTIONS_CREATE",
+        "FINANCIAL_TRANSACTIONS_READ",
+        "FINANCIAL_TRANSACTIONS_REVERSE",
+        "HR_EMPLOYEES_READ",
+        "INVENTORIES_READ",
+        "LOANS_READ",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "PAYROLLS_READ",
+        "REPORTS_CREATE",
+        "REPORTS_READ",
+        "SALES_DOCUMENTS_PAYMENT",
+        "SALES_DOCUMENTS_READ",
+        "SUPPLIERS_READ",
+        "TAXES_CREATE",
+        "TAXES_READ",
+        "TAXES_UPDATE",
+        "TAX_PAYMENT_RECORDS_PAY",
+        "TAX_PAYMENT_RECORDS_READ"
+      ],
+      "description": ""
+    },
+    {
+      "key": "FULL_PARTNER",
+      "label": "Full Partner",
+      "role": "PARTNER",
+      "category": "Role Profile",
+      "active": true,
+      "locked": false,
+      "permissions": [
+        "ACCOUNTING_CONFIRM",
+        "ACCOUNTING_CREATE",
+        "ACCOUNTING_READ",
+        "ACCOUNTING_REJECT",
+        "ACCOUNTING_UPDATE",
+        "ACTIVITY_LOGS_READ",
+        "AI_FORECASTING_CREATE",
+        "AI_INSIGHTS_READ",
+        "ANALYTICS_READ",
+        "ASSETS_CREATE",
+        "ASSETS_DEPRECIATE",
+        "ASSETS_DISPOSE",
+        "ASSETS_READ",
+        "ASSETS_UPDATE",
+        "BUSINESS_ADMIN_READ",
+        "BUSINESS_READ",
+        "BUSINESS_UPDATE",
+        "CAPITAL_CREATE",
+        "CAPITAL_READ",
+        "CRM_CREATE",
+        "CRM_READ",
+        "CRM_UPDATE",
+        "CUSTOMERS_CREATE",
+        "CUSTOMERS_DELETE",
+        "CUSTOMERS_READ",
+        "CUSTOMERS_UPDATE",
+        "EMPLOYEE_REQUESTS_READ",
+        "EMPLOYEE_REQUESTS_REVIEW",
+        "EXPENSES_APPROVE",
+        "EXPENSES_CREATE",
+        "EXPENSES_DELETE",
+        "EXPENSES_PAY",
+        "EXPENSES_READ",
+        "EXPENSES_UPDATE",
+        "FEEDBACKS_READ",
+        "FINANCIAL_TRANSACTIONS_CREATE",
+        "FINANCIAL_TRANSACTIONS_READ",
+        "FINANCIAL_TRANSACTIONS_REVERSE",
+        "HR_EMPLOYEES_READ",
+        "HR_PAYROLL_READ",
+        "INVENTORIES_CREATE",
+        "INVENTORIES_DELETE",
+        "INVENTORIES_READ",
+        "INVENTORIES_UPDATE",
+        "LOANS_CREATE",
+        "LOANS_PAY",
+        "LOANS_READ",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ",
+        "NOTIFICATIONS_UPDATE",
+        "PAYROLLS_APPROVE",
+        "PAYROLLS_CREATE",
+        "PAYROLLS_PAY",
+        "PAYROLLS_READ",
+        "REPORTS_CREATE",
+        "REPORTS_READ",
+        "SALES_DOCUMENTS_CANCEL",
+        "SALES_DOCUMENTS_CREATE",
+        "SALES_DOCUMENTS_DELETE",
+        "SALES_DOCUMENTS_ISSUE",
+        "SALES_DOCUMENTS_PAYMENT",
+        "SALES_DOCUMENTS_READ",
+        "SALES_DOCUMENTS_UPDATE",
+        "STOCK_MOVEMENTS_CREATE",
+        "STOCK_MOVEMENTS_READ",
+        "SUPPLIERS_CREATE",
+        "SUPPLIERS_READ",
+        "SUPPLIERS_UPDATE",
+        "TAXES_CREATE",
+        "TAXES_DELETE",
+        "TAXES_READ",
+        "TAXES_UPDATE",
+        "TAX_PAYMENT_RECORDS_PAY",
+        "TAX_PAYMENT_RECORDS_READ"
+      ],
+      "description": ""
+    },
+    {
+      "key": "CUSTOM",
+      "label": "Custom",
+      "role": "PARTNER",
+      "category": "Role Profile",
+      "active": true,
+      "locked": true,
+      "permissions": [
+        "BUSINESS_ADMIN_READ",
+        "BUSINESS_READ",
+        "MY_ACCOUNT_CREATE",
+        "MY_ACCOUNT_DELETE",
+        "MY_ACCOUNT_READ",
+        "MY_ACCOUNT_UPDATE",
+        "NOTIFICATIONS_READ"
+      ],
+      "description": ""
+    }
+  ],
+  "catalog_info": {
+    "name": "SMEGROW Platform Feature, AI and Permission Catalog",
+    "description": "Editable platform catalog used by System Administration. Keys are machine identifiers; labels/descriptions are for people. Do not rename locked keys unless corresponding code is changed.",
+    "sections": {
+      "feature_tags": "Subscription/business feature switches and limits.",
+      "ai_tags": "AI model and AI insight capability tags.",
+      "permission_tags": "Authorization permissions assigned through role profiles.",
+      "role_tags": "Core business membership roles.",
+      "role_profiles": "Named permission bundles for business users."
+    },
+    "business_types": "Business categories are intentionally kept in business_types.json because they are shared by registration and trained ML category normalization."
+  }
+}

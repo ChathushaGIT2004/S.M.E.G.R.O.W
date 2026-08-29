@@ -1,0 +1,168 @@
+/* ==========================================================================\n   SMEGROW Hybrid Glass\n   --------------------------------------------------------------------------\n   Purpose: preserve the previous SMEGROW page layouts while borrowing only\n   restrained glass/surface polish from the newer Apple-like visual pass.\n\n   IMPORTANT: every rule is explicitly excluded from body.landing-page.\n   The landing page therefore continues to use the previous landing.css and\n   previous landing markup/JS without hybrid overrides.\n   ========================================================================== */
+
+:root {
+  --hybrid-radius-lg: 20px;
+  --hybrid-radius-md: 15px;
+  --hybrid-radius-sm: 12px;
+  --hybrid-blur: 22px;
+  --hybrid-ease: cubic-bezier(.22,.8,.2,1);
+}
+
+/* Keep the previous layout dimensions and structure. Only polish surfaces. */
+body:not(.landing-page) {
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body:not(.landing-page) .sidebar,
+body:not(.landing-page) .topbar,
+body:not(.landing-page) .card,
+body:not(.landing-page) .modal,
+body:not(.landing-page) .table-wrap,
+body:not(.landing-page) .filters,
+body:not(.landing-page) .tabs,
+body:not(.landing-page) .quick,
+body:not(.landing-page) .note,
+body:not(.landing-page) .auth-card,
+body:not(.landing-page) .business-chip,
+body:not(.landing-page) .profile,
+body:not(.landing-page) .panel,
+body:not(.landing-page) .surface,
+body:not(.landing-page) .view-card {
+  backdrop-filter: blur(var(--hybrid-blur)) saturate(135%);
+  -webkit-backdrop-filter: blur(var(--hybrid-blur)) saturate(135%);
+}
+
+body:not(.landing-page) .sidebar,
+body:not(.landing-page) .topbar {
+  border-color: var(--glass-edge, var(--line));
+  box-shadow: var(--glass-shadow, 0 18px 44px rgba(0,0,0,.12));
+}
+
+body:not(.landing-page) .card,
+body:not(.landing-page) .modal,
+body:not(.landing-page) .auth-card,
+body:not(.landing-page) .panel,
+body:not(.landing-page) .view-card {
+  border-radius: var(--hybrid-radius-lg);
+  border-color: var(--glass-edge, var(--line));
+  box-shadow: var(--glass-shadow, 0 14px 34px rgba(0,0,0,.10));
+  transition: border-color .18s ease, box-shadow .18s ease, transform .18s var(--hybrid-ease);
+}
+
+body:not(.landing-page) .card:hover,
+body:not(.landing-page) .view-card:hover {
+  border-color: color-mix(in srgb, var(--primary) 20%, var(--line));
+  box-shadow: var(--glass-shadow-lg, 0 20px 48px rgba(0,0,0,.14));
+}
+
+/* Preserve previous sidebar proportions; only soften controls. */
+body:not(.landing-page) .nav a,
+body:not(.landing-page) .side-link,
+body:not(.landing-page) .business-chip,
+body:not(.landing-page) .profile,
+body:not(.landing-page) .icon-btn,
+body:not(.landing-page) .btn,
+body:not(.landing-page) button,
+body:not(.landing-page) .pill {
+  transition: background .16s ease, color .16s ease, border-color .16s ease,
+              box-shadow .16s ease, transform .16s var(--hybrid-ease);
+}
+
+body:not(.landing-page) .nav a,
+body:not(.landing-page) .side-link {
+  border-radius: 12px;
+}
+
+body:not(.landing-page) .icon-btn,
+body:not(.landing-page) .pill,
+body:not(.landing-page) .profile {
+  border-radius: 13px;
+}
+
+body:not(.landing-page) button:not(.menu-button),
+body:not(.landing-page) .btn {
+  border-radius: 12px;
+}
+
+body:not(.landing-page) input,
+body:not(.landing-page) select,
+body:not(.landing-page) textarea {
+  border-radius: 12px;
+  transition: border-color .16s ease, box-shadow .16s ease, background .16s ease;
+}
+
+body:not(.landing-page) input:focus,
+body:not(.landing-page) select:focus,
+body:not(.landing-page) textarea:focus {
+  outline: none;
+  border-color: color-mix(in srgb, var(--primary) 58%, var(--line));
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--primary) 14%, transparent);
+}
+
+/* Tables stay in the previous layout; improve legibility and glass framing. */
+body:not(.landing-page) .table-wrap {
+  border-radius: var(--hybrid-radius-md);
+  overflow: auto;
+}
+
+body:not(.landing-page) table thead th {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+body:not(.landing-page) tbody tr {
+  transition: background .14s ease;
+}
+
+body:not(.landing-page) tbody tr:hover {
+  background: color-mix(in srgb, var(--primary) 5%, transparent);
+}
+
+/* Dashboard quick actions remain the previous design and permission logic. */
+body:not(.landing-page) .quick-action,
+body:not(.landing-page) .quick-action-card,
+body:not(.landing-page) .quick a,
+body:not(.landing-page) [class*="quick-action"] {
+  border-radius: var(--hybrid-radius-md);
+}
+
+/* Modal motion: small and restrained, no layout redesign. */
+body:not(.landing-page) .modal-backdrop.open .modal,
+body:not(.landing-page) .modal-backdrop.show .modal {
+  animation: smegrowHybridModal .18s var(--hybrid-ease) both;
+}
+
+@keyframes smegrowHybridModal {
+  from { opacity: 0; transform: translateY(8px) scale(.992); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Preserve previous mobile breakpoints and shell behaviour. */
+@media (max-width: 780px) {
+  body:not(.landing-page) .card,
+  body:not(.landing-page) .modal,
+  body:not(.landing-page) .auth-card,
+  body:not(.landing-page) .panel,
+  body:not(.landing-page) .view-card {
+    border-radius: 16px;
+  }
+}
+
+/* Explicit safety fence: the previous landing design wins completely. */
+body.landing-page .site-header,
+body.landing-page .public-nav,
+body.landing-page .public-glass,
+body.landing-page .hero,
+body.landing-page .hero-product,
+body.landing-page .product-window,
+body.landing-page .public-card,
+body.landing-page .bento-card,
+body.landing-page .module-card,
+body.landing-page .plan,
+body.landing-page .faq,
+body.landing-page .closing-cta,
+body.landing-page .public-btn,
+body.landing-page .theme-button {
+  /* Intentionally no overrides. landing.css remains authoritative. */
+}

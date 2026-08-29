@@ -1,0 +1,187 @@
+/* SMEGROW theme: burgundy
+   Loaded dynamically by assets/js/theme.js.
+*/
+
+html[data-theme="burgundy"] {
+  --theme-color-scheme: dark;
+  --bg: #17090d;
+  --panel: rgba(53,18,28,.41);
+  --solid: rgba(65,22,34,.70);
+  --text: #fff1f4;
+  --muted: #c3a5ad;
+  --line: rgba(224,137,158,.10);
+  --primary: #b94b68;
+  --primary2: #d46980;
+  --accent: #e69aad;
+  --good: #77d0a3;
+  --warn: #e2b867;
+  --bad: #ff8a94;
+  --glass-bg: rgba(53,18,29,.30);
+  --glass-edge: rgba(225,146,164,.14);
+  --glass-shadow: 0 18px 44px rgba(20,3,8,.34);
+  --glass-inner: inset 0 1px 0 rgba(255,221,230,.07);
+  --sidebar-bg: rgba(38,10,18,.70);
+  --sidebar-border: rgba(225,146,164,.12);
+  --sidebar-text: #fff2f5;
+  --input-bg: rgba(185,75,104,.05);
+  --input-border: rgba(225,146,164,.10);
+  --focus-ring: rgba(185,75,104,.15);
+  --primary-button: linear-gradient(135deg,#9c3854,#c95c75);
+  --primary-button-text: #ffffff;
+  --auth-hero-bg: rgba(33,8,15,.75);
+  --nav-active-bg: rgba(185,75,104,.14);
+  --nav-active-border: rgba(225,146,164,.15);
+  --nav-active-text: #ffffff;
+  --nav-hover-bg: rgba(255,255,255,.035);
+  --table-head-bg: rgba(62,21,32,.46);
+}
+
+html[data-theme="burgundy"],
+html[data-theme="burgundy"] body {
+  color-scheme: var(--theme-color-scheme);
+}
+
+html[data-theme="burgundy"] body {
+  background:
+    radial-gradient(circle at 14% 10%, rgba(181,63,94,.18), transparent 28%),
+    radial-gradient(circle at 86% 16%, rgba(215,92,121,.12), transparent 28%),
+    radial-gradient(circle at 64% 88%, rgba(109,37,57,.10), transparent 30%),
+    linear-gradient(145deg,#17090d,#260e16 50%,#3a1621) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="burgundy"] .card,
+html[data-theme="burgundy"] .topbar,
+html[data-theme="burgundy"] .modal,
+html[data-theme="burgundy"] .auth-card,
+html[data-theme="burgundy"] .filters,
+html[data-theme="burgundy"] .table-wrap,
+html[data-theme="burgundy"] .tabs,
+html[data-theme="burgundy"] .quick,
+html[data-theme="burgundy"] .metric-list > div,
+html[data-theme="burgundy"] .note,
+html[data-theme="burgundy"] .glass-soft,
+html[data-theme="burgundy"] .business-chip,
+html[data-theme="burgundy"] .profile {
+  background: var(--glass-bg) !important;
+  border-color: var(--glass-edge) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+  backdrop-filter: blur(24px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(130%) !important;
+}
+
+html[data-theme="burgundy"] .sidebar {
+  background: var(--sidebar-bg) !important;
+  border-color: var(--sidebar-border) !important;
+  color: var(--sidebar-text) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+}
+
+html[data-theme="burgundy"] .sidebar .brand,
+html[data-theme="burgundy"] .sidebar .nav a,
+html[data-theme="burgundy"] .sidebar .side-link {
+  color: var(--sidebar-text) !important;
+}
+
+html[data-theme="burgundy"] .nav a.active {
+  background: var(--nav-active-bg) !important;
+  border-color: var(--nav-active-border) !important;
+  color: var(--nav-active-text) !important;
+}
+
+html[data-theme="burgundy"] .nav a:hover {
+  background: var(--nav-hover-bg) !important;
+  transform: none !important;
+}
+
+html[data-theme="burgundy"] input,
+html[data-theme="burgundy"] select,
+html[data-theme="burgundy"] textarea,
+html[data-theme="burgundy"] .secondary,
+html[data-theme="burgundy"] .ghost,
+html[data-theme="burgundy"] .icon-btn {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="burgundy"] input:focus,
+html[data-theme="burgundy"] select:focus,
+html[data-theme="burgundy"] textarea:focus {
+  transform: none !important;
+  box-shadow: 0 0 0 3px var(--focus-ring), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+
+html[data-theme="burgundy"] .primary {
+  background: var(--primary-button) !important;
+  color: var(--primary-button-text) !important;
+  border-color: transparent !important;
+}
+
+html[data-theme="burgundy"] .auth-hero {
+  background: var(--auth-hero-bg) !important;
+  border-color: var(--glass-edge) !important;
+}
+
+html[data-theme="burgundy"] .auth-action.secondary {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="burgundy"] .data-table th {
+  background: var(--table-head-bg) !important;
+  color: var(--muted) !important;
+}
+
+html[data-theme="burgundy"] .data-table td {
+  color: var(--text) !important;
+}
+
+html[data-theme="burgundy"] .data-table tr:hover td {
+  background: transparent !important;
+}
+
+html[data-theme="burgundy"] .page-head p,
+html[data-theme="burgundy"] .section-head p,
+html[data-theme="burgundy"] .kpi span,
+html[data-theme="burgundy"] .kpi small,
+html[data-theme="burgundy"] .muted,
+html[data-theme="burgundy"] label {
+  color: var(--muted) !important;
+}
+
+html[data-theme="burgundy"] .eyebrow {
+  color: var(--accent) !important;
+}
+
+html[data-theme="burgundy"] .logo-mark {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="burgundy"] .logo-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+html[data-theme="burgundy"] .card:hover,
+html[data-theme="burgundy"] .quick:hover,
+html[data-theme="burgundy"] .primary:hover,
+html[data-theme="burgundy"] .secondary:hover,
+html[data-theme="burgundy"] .ghost:hover,
+html[data-theme="burgundy"] .icon-btn:hover,
+html[data-theme="burgundy"] .profile:hover,
+html[data-theme="burgundy"] .auth-action:hover,
+html[data-theme="burgundy"] .auth-role-card:hover,
+html[data-theme="burgundy"] .side-link:hover {
+  transform: none !important;
+  filter: none !important;
+}
+
+html[data-theme="burgundy"] .pill,
+html[data-theme="burgundy"] .status {
+  border-color: var(--glass-edge) !important;
+}

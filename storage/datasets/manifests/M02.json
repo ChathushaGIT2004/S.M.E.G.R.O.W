@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "model": "MODEL_2_GLOBAL_SALES",
+  "description": "Add every manually supplied global sales dataset here. Training reads all enabled entries and combines them.",
+  "datasets": [
+    {
+      "id": "example_global_sales",
+      "name": "Example Global Sales Dataset",
+      "file": "raw/Sri_Lanka_SME_Sales_Dataset_2016_2025.xlsx",
+      "type": "excel",
+      "sheet": "Sales Data",
+      "enabled": true,
+      "defaults": {
+        "is_synthetic": true,
+        "data_source": "SYNTHETIC_GENERATED"
+      },
+      "column_map": {},
+      "namespace_business_ids": true
+    }
+  ]
+}

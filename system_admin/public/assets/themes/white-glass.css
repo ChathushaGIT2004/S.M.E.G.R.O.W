@@ -1,0 +1,189 @@
+/* SMEGROW theme: white
+   Loaded dynamically by assets/js/theme.js.
+   Edit this file freely without touching app.css.
+*/
+
+html[data-theme="white"] {
+  --theme-color-scheme: light;
+  --bg: #eef3f8;
+  --panel: rgba(255,255,255,.36);
+  --solid: rgba(255,255,255,.72);
+  --text: #0d1726;
+  --muted: #657386;
+  --line: rgba(24,39,58,.10);
+  --primary: #2468aa;
+  --primary2: #4c97cf;
+  --accent: #2468aa;
+  --good: #17734a;
+  --warn: #a66005;
+  --bad: #b3261e;
+  --glass-bg: rgba(255,255,255,.34);
+  --glass-edge: rgba(255,255,255,.72);
+  --glass-shadow: 0 18px 42px rgba(28,46,70,.09);
+  --glass-inner: inset 0 1px 0 rgba(255,255,255,.82);
+  --sidebar-bg: rgba(255,255,255,.40);
+  --sidebar-border: rgba(255,255,255,.64);
+  --sidebar-text: #152233;
+  --input-bg: rgba(255,255,255,.24);
+  --input-border: rgba(28,46,70,.10);
+  --focus-ring: rgba(36,104,170,.10);
+  --primary-button: linear-gradient(135deg,#255f97,#4d91c2);
+  --primary-button-text: #ffffff;
+  --auth-hero-bg: rgba(25,43,61,.82);
+  --nav-active-bg: rgba(255,255,255,.50);
+  --nav-active-border: rgba(255,255,255,.72);
+  --nav-active-text: #102035;
+  --nav-hover-bg: rgba(255,255,255,.24);
+  --table-head-bg: rgba(255,255,255,.58);
+}
+
+html[data-theme="white"],
+html[data-theme="white"] body {
+  color-scheme: var(--theme-color-scheme);
+}
+
+html[data-theme="white"] body {
+  background: radial-gradient(circle at 15% 12%,rgba(85,145,210,.12),transparent 28%),
+    radial-gradient(circle at 88% 20%,rgba(101,190,178,.10),transparent 25%),
+    linear-gradient(145deg,#edf3f8,#f8fbfd 48%,#eef7f5) !important;
+  color: var(--text) !important;
+}
+
+/* Main glass panes */
+html[data-theme="white"] .card,
+html[data-theme="white"] .topbar,
+html[data-theme="white"] .modal,
+html[data-theme="white"] .auth-card,
+html[data-theme="white"] .filters,
+html[data-theme="white"] .table-wrap,
+html[data-theme="white"] .tabs,
+html[data-theme="white"] .quick,
+html[data-theme="white"] .metric-list > div,
+html[data-theme="white"] .note,
+html[data-theme="white"] .glass-soft,
+html[data-theme="white"] .business-chip,
+html[data-theme="white"] .profile {
+  background: var(--glass-bg) !important;
+  border-color: var(--glass-edge) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+  backdrop-filter: blur(24px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(130%) !important;
+}
+
+/* Sidebar */
+html[data-theme="white"] .sidebar {
+  background: var(--sidebar-bg) !important;
+  border-color: var(--sidebar-border) !important;
+  color: var(--sidebar-text) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+}
+html[data-theme="white"] .sidebar .brand,
+html[data-theme="white"] .sidebar .nav a,
+html[data-theme="white"] .sidebar .side-link {
+  color: var(--sidebar-text) !important;
+}
+html[data-theme="white"] .nav a.active {
+  background: var(--nav-active-bg) !important;
+  border-color: var(--nav-active-border) !important;
+  color: var(--nav-active-text) !important;
+}
+html[data-theme="white"] .nav a:hover {
+  background: var(--nav-hover-bg) !important;
+  transform: none !important;
+}
+
+/* Inputs and neutral controls */
+html[data-theme="white"] input,
+html[data-theme="white"] select,
+html[data-theme="white"] textarea,
+html[data-theme="white"] .secondary,
+html[data-theme="white"] .ghost,
+html[data-theme="white"] .icon-btn {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+html[data-theme="white"] input:focus,
+html[data-theme="white"] select:focus,
+html[data-theme="white"] textarea:focus {
+  transform: none !important;
+  box-shadow: 0 0 0 3px var(--focus-ring), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+
+/* Primary action */
+html[data-theme="white"] .primary {
+  background: var(--primary-button) !important;
+  color: var(--primary-button-text) !important;
+  border-color: transparent !important;
+}
+
+/* Auth */
+html[data-theme="white"] .auth-hero {
+  background: var(--auth-hero-bg) !important;
+  border-color: var(--glass-edge) !important;
+}
+html[data-theme="white"] .auth-action.secondary {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+
+/* Tables */
+html[data-theme="white"] .data-table th {
+  background: var(--table-head-bg) !important;
+  color: var(--muted) !important;
+}
+html[data-theme="white"] .data-table td {
+  color: var(--text) !important;
+}
+html[data-theme="white"] .data-table tr:hover td {
+  background: transparent !important;
+}
+
+/* Text */
+html[data-theme="white"] .page-head p,
+html[data-theme="white"] .section-head p,
+html[data-theme="white"] .kpi span,
+html[data-theme="white"] .kpi small,
+html[data-theme="white"] .muted,
+html[data-theme="white"] label {
+  color: var(--muted) !important;
+}
+html[data-theme="white"] .eyebrow {
+  color: var(--accent) !important;
+}
+
+/* Logo must remain transparent */
+html[data-theme="white"] .logo-mark {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+html[data-theme="white"] .logo-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* No hover lift / bounce. Only static color feedback. */
+html[data-theme="white"] .card:hover,
+html[data-theme="white"] .quick:hover,
+html[data-theme="white"] .primary:hover,
+html[data-theme="white"] .secondary:hover,
+html[data-theme="white"] .ghost:hover,
+html[data-theme="white"] .icon-btn:hover,
+html[data-theme="white"] .profile:hover,
+html[data-theme="white"] .auth-action:hover,
+html[data-theme="white"] .auth-role-card:hover,
+html[data-theme="white"] .side-link:hover {
+  transform: none !important;
+  filter: none !important;
+}
+
+
+html[data-theme="white"] .brand small,
+html[data-theme="white"] .business-chip small,
+html[data-theme="white"] .nav-group {
+  color: #657386 !important;
+}
+

@@ -1,0 +1,187 @@
+/* SMEGROW theme: ivory
+   Loaded dynamically by assets/js/theme.js.
+*/
+
+html[data-theme="ivory"] {
+  --theme-color-scheme: light;
+  --bg: #f3f0e7;
+  --panel: rgba(255,255,255,.55);
+  --solid: rgba(255,255,255,.82);
+  --text: #1f251b;
+  --muted: #68705f;
+  --line: rgba(70,83,54,.10);
+  --primary: #667a43;
+  --primary2: #889b5d;
+  --accent: #7b9052;
+  --good: #2e7d58;
+  --warn: #9e6f1a;
+  --bad: #b64a4a;
+  --glass-bg: rgba(255,255,255,.52);
+  --glass-edge: rgba(98,117,73,.13);
+  --glass-shadow: 0 18px 44px rgba(57,63,48,.12);
+  --glass-inner: inset 0 1px 0 rgba(255,255,255,.72);
+  --sidebar-bg: rgba(237,235,224,.78);
+  --sidebar-border: rgba(98,117,73,.12);
+  --sidebar-text: #263020;
+  --input-bg: rgba(104,123,71,.045);
+  --input-border: rgba(98,117,73,.12);
+  --focus-ring: rgba(102,122,67,.13);
+  --primary-button: linear-gradient(135deg,#657a43,#879b5d);
+  --primary-button-text: #ffffff;
+  --auth-hero-bg: rgba(244,241,232,.88);
+  --nav-active-bg: rgba(102,122,67,.11);
+  --nav-active-border: rgba(98,117,73,.14);
+  --nav-active-text: #ffffff;
+  --nav-hover-bg: rgba(70,83,54,.045);
+  --table-head-bg: rgba(236,234,224,.78);
+}
+
+html[data-theme="ivory"],
+html[data-theme="ivory"] body {
+  color-scheme: var(--theme-color-scheme);
+}
+
+html[data-theme="ivory"] body {
+  background:
+    radial-gradient(circle at 14% 10%, rgba(119,139,83,.13), transparent 28%),
+    radial-gradient(circle at 86% 16%, rgba(168,180,126,.11), transparent 28%),
+    radial-gradient(circle at 64% 88%, rgba(110,123,88,.08), transparent 30%),
+    linear-gradient(145deg,#f3f0e7,#ece8dc 50%,#e7e2d2) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="ivory"] .card,
+html[data-theme="ivory"] .topbar,
+html[data-theme="ivory"] .modal,
+html[data-theme="ivory"] .auth-card,
+html[data-theme="ivory"] .filters,
+html[data-theme="ivory"] .table-wrap,
+html[data-theme="ivory"] .tabs,
+html[data-theme="ivory"] .quick,
+html[data-theme="ivory"] .metric-list > div,
+html[data-theme="ivory"] .note,
+html[data-theme="ivory"] .glass-soft,
+html[data-theme="ivory"] .business-chip,
+html[data-theme="ivory"] .profile {
+  background: var(--glass-bg) !important;
+  border-color: var(--glass-edge) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+  backdrop-filter: blur(24px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(130%) !important;
+}
+
+html[data-theme="ivory"] .sidebar {
+  background: var(--sidebar-bg) !important;
+  border-color: var(--sidebar-border) !important;
+  color: var(--sidebar-text) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+}
+
+html[data-theme="ivory"] .sidebar .brand,
+html[data-theme="ivory"] .sidebar .nav a,
+html[data-theme="ivory"] .sidebar .side-link {
+  color: var(--sidebar-text) !important;
+}
+
+html[data-theme="ivory"] .nav a.active {
+  background: var(--nav-active-bg) !important;
+  border-color: var(--nav-active-border) !important;
+  color: var(--nav-active-text) !important;
+}
+
+html[data-theme="ivory"] .nav a:hover {
+  background: var(--nav-hover-bg) !important;
+  transform: none !important;
+}
+
+html[data-theme="ivory"] input,
+html[data-theme="ivory"] select,
+html[data-theme="ivory"] textarea,
+html[data-theme="ivory"] .secondary,
+html[data-theme="ivory"] .ghost,
+html[data-theme="ivory"] .icon-btn {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="ivory"] input:focus,
+html[data-theme="ivory"] select:focus,
+html[data-theme="ivory"] textarea:focus {
+  transform: none !important;
+  box-shadow: 0 0 0 3px var(--focus-ring), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+
+html[data-theme="ivory"] .primary {
+  background: var(--primary-button) !important;
+  color: var(--primary-button-text) !important;
+  border-color: transparent !important;
+}
+
+html[data-theme="ivory"] .auth-hero {
+  background: var(--auth-hero-bg) !important;
+  border-color: var(--glass-edge) !important;
+}
+
+html[data-theme="ivory"] .auth-action.secondary {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="ivory"] .data-table th {
+  background: var(--table-head-bg) !important;
+  color: var(--muted) !important;
+}
+
+html[data-theme="ivory"] .data-table td {
+  color: var(--text) !important;
+}
+
+html[data-theme="ivory"] .data-table tr:hover td {
+  background: transparent !important;
+}
+
+html[data-theme="ivory"] .page-head p,
+html[data-theme="ivory"] .section-head p,
+html[data-theme="ivory"] .kpi span,
+html[data-theme="ivory"] .kpi small,
+html[data-theme="ivory"] .muted,
+html[data-theme="ivory"] label {
+  color: var(--muted) !important;
+}
+
+html[data-theme="ivory"] .eyebrow {
+  color: var(--accent) !important;
+}
+
+html[data-theme="ivory"] .logo-mark {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="ivory"] .logo-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+html[data-theme="ivory"] .card:hover,
+html[data-theme="ivory"] .quick:hover,
+html[data-theme="ivory"] .primary:hover,
+html[data-theme="ivory"] .secondary:hover,
+html[data-theme="ivory"] .ghost:hover,
+html[data-theme="ivory"] .icon-btn:hover,
+html[data-theme="ivory"] .profile:hover,
+html[data-theme="ivory"] .auth-action:hover,
+html[data-theme="ivory"] .auth-role-card:hover,
+html[data-theme="ivory"] .side-link:hover {
+  transform: none !important;
+  filter: none !important;
+}
+
+html[data-theme="ivory"] .pill,
+html[data-theme="ivory"] .status {
+  border-color: var(--glass-edge) !important;
+}

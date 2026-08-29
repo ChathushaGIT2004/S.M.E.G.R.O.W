@@ -1,0 +1,125 @@
+{
+  "version": 2,
+  "description": "SMEGROW feedback sentiment training datasets",
+  "defaults": {
+    "drop_empty_reviews": true,
+    "drop_exact_duplicate_reviews": true,
+    "normalize_labels": true
+  },
+  "datasets": [
+    {
+      "id": "amazon_reviews",
+      "enabled": true,
+      "path": "raw/amazon_reviews.csv",
+      "format": "csv",
+      "review_column": "reviewText",
+      "rating_column": "overall",
+      "sentiment_source": "rating",
+      "product_column": null,
+      "source_type": "KAGGLE_PRODUCT_REVIEWS",
+      "max_per_class": 5000
+    },
+    {
+      "id": "womens_clothing_reviews",
+      "enabled": true,
+      "path": "raw/womens_clothing_reviews.csv",
+      "format": "csv",
+      "review_column": "Review Text",
+      "rating_column": "Rating",
+      "sentiment_source": "rating",
+      "product_column": "Class Name",
+      "source_type": "KAGGLE_CLOTHING_REVIEWS",
+      "max_per_class": 150000
+    },
+    {
+      "id": "beauty_reviews",
+      "enabled": true,
+      "path": "raw/beauty_reviews.csv",
+      "format": "csv",
+      "review_column": "review_text",
+      "rating_column": "rating",
+      "sentiment_source": "rating",
+      "product_column": "product_name",
+      "source_type": "KAGGLE_BEAUTY_REVIEWS",
+      "max_per_class": 150000
+    },
+    {
+      "id": "beauty_reviews 2",
+      "enabled": true,
+      "path": "raw/reviews_0-250.csv",
+      "format": "csv",
+      "review_column": "review_text",
+      "rating_column": "rating",
+      "sentiment_source": "rating",
+      "product_column": "product_name",
+      "source_type": "KAGGLE_BEAUTY_REVIEWS",
+      "max_per_class": 150000
+    },
+    {
+      "id": "beauty_reviews 2",
+      "enabled": true,
+      "path": "raw/reviews_0-250.csv",
+      "format": "csv",
+      "review_column": "review_text",
+      "rating_column": "rating",
+      "sentiment_source": "rating",
+      "product_column": "product_name",
+      "source_type": "KAGGLE_BEAUTY_REVIEWS",
+      "max_per_class": 150000
+    },
+    {
+      "id": "beauty_reviews 3",
+      "enabled": true,
+      "path": "raw/reviews_250-500.csv",
+      "format": "csv",
+      "review_column": "review_text",
+      "rating_column": "rating",
+      "sentiment_source": "rating",
+      "product_column": "product_name",
+      "source_type": "KAGGLE_BEAUTY_REVIEWS",
+      "max_per_class": 150000000
+    },
+    {
+      "id": "beauty_reviews 4",
+      "enabled": true,
+      "path": "raw/reviews_500-750.csv",
+      "format": "csv",
+      "review_column": "review_text",
+      "rating_column": "rating",
+      "sentiment_source": "rating",
+      "product_column": "product_name",
+      "source_type": "KAGGLE_BEAUTY_REVIEWS",
+      "max_per_class": 150000
+    },
+    {
+      "id": "beauty_reviews 5",
+      "enabled": true,
+      "path": "raw/reviews_750-1250.csv",
+      "format": "csv",
+      "review_column": "review_text",
+      "rating_column": "rating",
+      "sentiment_source": "rating",
+      "product_column": "product_name",
+      "source_type": "KAGGLE_BEAUTY_REVIEWS",
+      "max_per_class": 150000
+    },
+    {
+      "id": "beauty_reviews 6",
+      "enabled": true,
+      "path": "raw/reviews_1250-end.csv",
+      "format": "csv",
+      "review_column": "review_text",
+      "rating_column": "rating",
+      "sentiment_source": "rating",
+      "product_column": "product_name",
+      "source_type": "KAGGLE_BEAUTY_REVIEWS",
+      "max_per_class": 150000
+    }
+  ],
+  "balancing": {
+    "enabled": true,
+    "strategy": "downsample_to_smallest_class",
+    "random_state": 42,
+    "max_rows_per_class": 150000
+  }
+}

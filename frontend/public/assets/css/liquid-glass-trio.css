@@ -1,0 +1,197 @@
+/* ==========================================================================\n   SMEGROW — Liquid Glass Trio\n   White Glass (main) · Blue Glass · Black Glass\n   Surface-only polish: preserves the existing SMEGROW layout and page design.\n   ========================================================================== */
+
+html[data-theme="white"],
+html[data-theme="blue"],
+html[data-theme="black"]{
+  --liquid-blur:28px;
+  --liquid-saturate:145%;
+  --liquid-radius:18px;
+  --liquid-radius-lg:24px;
+  --liquid-ease:cubic-bezier(.22,.8,.2,1);
+}
+
+/* Refraction/light edge without changing page geometry. */
+html[data-theme="white"] body:not(.landing-page)::after,
+html[data-theme="blue"] body:not(.landing-page)::after,
+html[data-theme="black"] body:not(.landing-page)::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-2;
+  pointer-events:none;
+  background:
+    radial-gradient(circle at 18% 4%,color-mix(in srgb,var(--primary) 11%,transparent),transparent 28%),
+    radial-gradient(circle at 82% 12%,color-mix(in srgb,var(--primary2) 8%,transparent),transparent 30%);
+}
+
+html[data-theme="white"] body:not(.landing-page) .sidebar,
+html[data-theme="white"] body:not(.landing-page) .topbar,
+html[data-theme="white"] body:not(.landing-page) .card,
+html[data-theme="white"] body:not(.landing-page) .modal,
+html[data-theme="white"] body:not(.landing-page) .table-wrap,
+html[data-theme="white"] body:not(.landing-page) .filters,
+html[data-theme="white"] body:not(.landing-page) .tabs,
+html[data-theme="white"] body:not(.landing-page) .business-chip,
+html[data-theme="white"] body:not(.landing-page) .profile,
+html[data-theme="blue"] body:not(.landing-page) .sidebar,
+html[data-theme="blue"] body:not(.landing-page) .topbar,
+html[data-theme="blue"] body:not(.landing-page) .card,
+html[data-theme="blue"] body:not(.landing-page) .modal,
+html[data-theme="blue"] body:not(.landing-page) .table-wrap,
+html[data-theme="blue"] body:not(.landing-page) .filters,
+html[data-theme="blue"] body:not(.landing-page) .tabs,
+html[data-theme="blue"] body:not(.landing-page) .business-chip,
+html[data-theme="blue"] body:not(.landing-page) .profile,
+html[data-theme="black"] body:not(.landing-page) .sidebar,
+html[data-theme="black"] body:not(.landing-page) .topbar,
+html[data-theme="black"] body:not(.landing-page) .card,
+html[data-theme="black"] body:not(.landing-page) .modal,
+html[data-theme="black"] body:not(.landing-page) .table-wrap,
+html[data-theme="black"] body:not(.landing-page) .filters,
+html[data-theme="black"] body:not(.landing-page) .tabs,
+html[data-theme="black"] body:not(.landing-page) .business-chip,
+html[data-theme="black"] body:not(.landing-page) .profile{
+  backdrop-filter:blur(var(--liquid-blur)) saturate(var(--liquid-saturate)) !important;
+  -webkit-backdrop-filter:blur(var(--liquid-blur)) saturate(var(--liquid-saturate)) !important;
+}
+
+html[data-theme="white"] body:not(.landing-page) .topbar,
+html[data-theme="blue"] body:not(.landing-page) .topbar,
+html[data-theme="black"] body:not(.landing-page) .topbar,
+html[data-theme="white"] body:not(.landing-page) .card,
+html[data-theme="blue"] body:not(.landing-page) .card,
+html[data-theme="black"] body:not(.landing-page) .card{
+  box-shadow:var(--glass-shadow),var(--glass-inner),inset 0 -1px 0 color-mix(in srgb,var(--text) 3%,transparent) !important;
+}
+
+/* Google-account-style compact switcher, rendered from core.js. */
+body:not(.landing-page) .business-switch-popover{
+  position:fixed;
+  z-index:5000;
+  width:336px;
+  max-width:calc(100vw - 24px);
+  max-height:min(520px,calc(100vh - 24px));
+  overflow:auto;
+  padding:10px;
+  border:1px solid var(--glass-edge-strong,var(--glass-edge,var(--line)));
+  border-radius:26px;
+  background:color-mix(in srgb,var(--solid) 91%,transparent);
+  color:var(--text);
+  backdrop-filter:blur(38px) saturate(165%);
+  -webkit-backdrop-filter:blur(38px) saturate(165%);
+  box-shadow:0 24px 70px rgba(0,0,0,.22),inset 0 1px 0 rgba(255,255,255,.20),inset 0 -1px 0 rgba(255,255,255,.035);
+  animation:smegrowBusinessPopover .16s var(--liquid-ease) both;
+  transform-origin:top right;
+  scrollbar-width:thin;
+}
+body:not(.landing-page) .business-switch-popover.opens-up{transform-origin:bottom right}
+@keyframes smegrowBusinessPopover{from{opacity:0;transform:translateY(-6px) scale(.982)}to{opacity:1;transform:none}}
+
+body:not(.landing-page) .compact-switch-loading{
+  min-height:82px;display:flex;align-items:center;gap:12px;padding:12px 10px;
+}
+body:not(.landing-page) .compact-switch-loading>span{
+  width:32px;height:32px;border-radius:50%;border:2px solid var(--glass-edge,var(--line));border-top-color:var(--primary);animation:smegrowSwitchSpin .7s linear infinite;
+}
+@keyframes smegrowSwitchSpin{to{transform:rotate(360deg)}}
+body:not(.landing-page) .compact-switch-loading b,
+body:not(.landing-page) .compact-switch-loading small{display:block}
+body:not(.landing-page) .compact-switch-loading b{font-size:.82rem}
+body:not(.landing-page) .compact-switch-loading small{margin-top:3px;color:var(--muted);font-size:.68rem}
+
+body:not(.landing-page) .compact-account-head{
+  display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:11px;
+  padding:9px 8px 12px;border-bottom:1px solid var(--glass-edge-soft,var(--line));
+}
+body:not(.landing-page) .compact-account-avatar{
+  width:44px;height:44px;border-radius:50%;display:grid;place-items:center;overflow:hidden;
+  background:linear-gradient(145deg,var(--primary),var(--primary2));color:#fff;font-weight:800;font-size:.92rem;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.30),0 8px 18px color-mix(in srgb,var(--primary) 18%,transparent);
+}
+body:not(.landing-page) .compact-account-copy{min-width:0;display:grid;gap:1px}
+body:not(.landing-page) .compact-account-copy small,
+body:not(.landing-page) .compact-account-copy b,
+body:not(.landing-page) .compact-account-copy span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body:not(.landing-page) .compact-account-copy small{font-size:.62rem;color:var(--muted)}
+body:not(.landing-page) .compact-account-copy b{font-size:.86rem;letter-spacing:-.01em}
+body:not(.landing-page) .compact-account-copy span{font-size:.64rem;color:var(--muted)}
+
+body:not(.landing-page) .compact-switch-title{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 9px 6px;
+}
+body:not(.landing-page) .compact-switch-title span{font-size:.69rem;font-weight:760;color:var(--text)}
+body:not(.landing-page) .compact-switch-title small{font-size:.59rem;color:var(--muted)}
+body:not(.landing-page) .compact-switch-list{display:grid;gap:3px;padding:2px 0 7px}
+body:not(.landing-page) .compact-switch-row{
+  appearance:none;width:100%;display:grid;grid-template-columns:36px minmax(0,1fr) 20px;align-items:center;gap:10px;
+  min-height:52px;padding:7px 9px;border:1px solid transparent;border-radius:15px;background:transparent;color:var(--text);
+  text-align:left;cursor:pointer;transition:background .14s ease,border-color .14s ease,opacity .14s ease;
+}
+body:not(.landing-page) .compact-switch-row:hover:not(:disabled){
+  background:color-mix(in srgb,var(--glass-bg-soft,var(--glass-bg)) 88%,transparent);
+  border-color:var(--glass-edge-soft,var(--line));
+}
+body:not(.landing-page) .compact-switch-row.is-active{
+  background:color-mix(in srgb,var(--primary) 7%,var(--glass-bg-soft,var(--glass-bg)));
+  border-color:color-mix(in srgb,var(--primary) 18%,var(--glass-edge-soft,var(--line)));
+}
+body:not(.landing-page) .compact-switch-row.is-switching{opacity:.58}
+body:not(.landing-page) .compact-switch-row:disabled{cursor:default}
+body:not(.landing-page) .compact-switch-logo{
+  width:36px;height:36px;border-radius:50%;display:grid;place-items:center;overflow:hidden;
+  background:var(--glass-bg-soft,var(--glass-bg));border:1px solid var(--glass-edge-soft,var(--line));font-size:.72rem;font-weight:800;
+}
+body:not(.landing-page) .compact-switch-logo img{width:100%;height:100%;object-fit:cover}
+body:not(.landing-page) .compact-switch-copy{min-width:0;display:grid;gap:2px}
+body:not(.landing-page) .compact-switch-copy b,
+body:not(.landing-page) .compact-switch-copy small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body:not(.landing-page) .compact-switch-copy b{font-size:.75rem;font-weight:680}
+body:not(.landing-page) .compact-switch-copy small{font-size:.63rem;color:var(--muted)}
+body:not(.landing-page) .compact-switch-state{justify-self:end;color:var(--muted);font-size:.8rem}
+body:not(.landing-page) .compact-switch-row.is-active .compact-switch-state{color:var(--primary);font-weight:900}
+
+body:not(.landing-page) .compact-switch-actions{
+  display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:9px 1px 1px;border-top:1px solid var(--glass-edge-soft,var(--line));
+}
+body:not(.landing-page) .compact-switch-actions a{
+  min-width:0;padding:8px 7px;border:1px solid var(--glass-edge-soft,var(--line));border-radius:12px;
+  background:color-mix(in srgb,var(--glass-bg-soft,var(--glass-bg)) 82%,transparent);color:var(--text);text-decoration:none;
+  text-align:center;font-size:.63rem;font-weight:700;
+}
+body:not(.landing-page) .compact-switch-actions a:hover{border-color:color-mix(in srgb,var(--primary) 36%,var(--line))}
+
+body:not(.landing-page) .compact-switch-empty,
+body:not(.landing-page) .compact-switch-error{padding:18px 12px;text-align:center;display:grid;gap:5px}
+body:not(.landing-page) .compact-switch-empty b,
+body:not(.landing-page) .compact-switch-error b{font-size:.76rem}
+body:not(.landing-page) .compact-switch-empty small,
+body:not(.landing-page) .compact-switch-error small{color:var(--muted);font-size:.65rem;line-height:1.45}
+body:not(.landing-page) .compact-switch-error button{
+  justify-self:center;margin-top:7px;padding:7px 11px;border-radius:10px;border:1px solid var(--glass-edge-soft,var(--line));
+  background:var(--glass-bg-soft,var(--glass-bg));color:var(--text);cursor:pointer;font-size:.65rem;font-weight:700;
+}
+
+body:not(.landing-page) .topbar [data-action="business-menu"]{position:relative;padding-right:30px!important}
+body:not(.landing-page) .profile-switch-chevron{
+  position:absolute;right:10px;top:50%;translate:0 -50%;font-size:.68rem;color:var(--muted);transition:transform .16s ease;
+}
+body:not(.landing-page) .topbar [data-action="business-menu"].is-open .profile-switch-chevron{transform:rotate(180deg)}
+
+/* White is intentionally the quiet main theme. */
+html[data-theme="white"] body:not(.landing-page) .business-switch-popover{
+  background:rgba(248,251,254,.78);
+  box-shadow:0 24px 70px rgba(37,55,77,.16),inset 0 1px 0 rgba(255,255,255,.88);
+}
+html[data-theme="blue"] body:not(.landing-page) .business-switch-popover{
+  background:rgba(12,31,49,.78);
+  box-shadow:0 26px 76px rgba(0,8,20,.42),inset 0 1px 0 rgba(220,240,255,.09);
+}
+html[data-theme="black"] body:not(.landing-page) .business-switch-popover{
+  background:rgba(13,15,18,.78);
+  box-shadow:0 28px 82px rgba(0,0,0,.52),inset 0 1px 0 rgba(255,255,255,.07);
+}
+
+@media(max-width:640px){
+  body:not(.landing-page) .business-switch-popover{width:min(320px,calc(100vw - 20px));border-radius:22px;padding:9px}
+  body:not(.landing-page) .compact-switch-actions{grid-template-columns:1fr}
+}

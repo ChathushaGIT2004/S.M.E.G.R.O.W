@@ -1,0 +1,41 @@
+{
+  "overall_trend_factor": 0.977067852658493,
+  "peers": [
+    {
+      "business_id": 20,
+      "similarity": 0.9925
+    },
+    {
+      "business_id": 19,
+      "similarity": 0.9908
+    },
+    {
+      "business_id": 3,
+      "similarity": 0.9893
+    },
+    {
+      "business_id": 2,
+      "similarity": 0.9875
+    },
+    {
+      "business_id": 4,
+      "similarity": 0.9856
+    },
+    {
+      "business_id": 5,
+      "similarity": 0.9594
+    },
+    {
+      "business_id": 6,
+      "similarity": 0.9219
+    },
+    {
+      "business_id": 18,
+      "similarity": 0.9173
+    }
+  ],
+  "quality": 0.9,
+  "training_data_until": "2026-08-21",
+  "training_rows": 1920,
+  "trained_at_utc": "2026-08-21T03:42:40.736686+00:00"
+}

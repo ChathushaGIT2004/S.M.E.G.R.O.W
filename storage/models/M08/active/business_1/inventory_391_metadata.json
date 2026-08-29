@@ -1,0 +1,29 @@
+{
+  "algorithm": "HistGradientBoosting",
+  "target_col": "daily_quantity",
+  "prefix": "quantity",
+  "lags": [
+    1,
+    2,
+    3,
+    7,
+    14,
+    28
+  ],
+  "rolls": [
+    7,
+    14,
+    28
+  ],
+  "metrics": {
+    "mae": 0.16298604604980269,
+    "rmse": 0.44998108655217406,
+    "wape": 1.3853813914233228
+  },
+  "quality": 0.05,
+  "training_rows": 337,
+  "training_data_until": "2026-08-11",
+  "trained_at_utc": "2026-08-21T03:46:41.090241+00:00",
+  "model_name": "SMEGROW Local Product Demand Model",
+  "model_version": "1.0.0"
+}

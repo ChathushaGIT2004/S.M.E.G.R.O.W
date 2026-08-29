@@ -1,0 +1,12 @@
+{
+  "model_name": "SMEGROW Temporal Context Model",
+  "model_version": "1.1.0",
+  "model_type": "deterministic_temporal_context_engine",
+  "trained_at_utc": "2026-08-26T14:21:03.609065+00:00",
+  "coverage_start": "2006-01-01",
+  "coverage_end": "2026-12-31",
+  "event_type_count": 57,
+  "seasonal_event_count": 6347,
+  "crisis_event_count": 91,
+  "dataset_count": 1
+}

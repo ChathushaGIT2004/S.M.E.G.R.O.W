@@ -1,0 +1,189 @@
+/* SMEGROW theme: darkblue
+   Loaded dynamically by assets/js/theme.js.
+   Edit this file freely without touching app.css.
+*/
+
+html[data-theme="darkblue"] {
+  --theme-color-scheme: dark;
+  --bg: #07111d;
+  --panel: rgba(10,24,42,.38);
+  --solid: rgba(10,28,49,.66);
+  --text: #ecf5ff;
+  --muted: #9fb1c5;
+  --line: rgba(123,179,255,.10);
+  --primary: #2d8bff;
+  --primary2: #19c3ff;
+  --accent: #55b8ff;
+  --good: #67d6a7;
+  --warn: #f0be67;
+  --bad: #ff8f8f;
+  --glass-bg: rgba(12,32,58,.28);
+  --glass-edge: rgba(134,195,255,.14);
+  --glass-shadow: 0 18px 44px rgba(0,10,24,.30);
+  --glass-inner: inset 0 1px 0 rgba(203,229,255,.08);
+  --sidebar-bg: rgba(7,20,37,.64);
+  --sidebar-border: rgba(138,198,255,.12);
+  --sidebar-text: #edf5ff;
+  --input-bg: rgba(37,110,220,.045);
+  --input-border: rgba(134,195,255,.09);
+  --focus-ring: rgba(45,139,255,.12);
+  --primary-button: linear-gradient(135deg,#256cf1,#17baf8);
+  --primary-button-text: #ffffff;
+  --auth-hero-bg: rgba(5,17,31,.72);
+  --nav-active-bg: rgba(43,123,255,.13);
+  --nav-active-border: rgba(134,195,255,.14);
+  --nav-active-text: #ffffff;
+  --nav-hover-bg: rgba(255,255,255,.035);
+  --table-head-bg: rgba(12,32,58,.42);
+}
+
+html[data-theme="darkblue"],
+html[data-theme="darkblue"] body {
+  color-scheme: var(--theme-color-scheme);
+}
+
+html[data-theme="darkblue"] body {
+  background: radial-gradient(circle at 14% 10%,rgba(43,123,255,.18),transparent 28%),
+    radial-gradient(circle at 86% 16%,rgba(34,197,255,.12),transparent 28%),
+    radial-gradient(circle at 64% 88%,rgba(23,72,145,.10),transparent 30%),
+    linear-gradient(145deg,#07111d,#08172a 50%,#0b1f38) !important;
+  color: var(--text) !important;
+}
+
+/* Main glass panes */
+html[data-theme="darkblue"] .card,
+html[data-theme="darkblue"] .topbar,
+html[data-theme="darkblue"] .modal,
+html[data-theme="darkblue"] .auth-card,
+html[data-theme="darkblue"] .filters,
+html[data-theme="darkblue"] .table-wrap,
+html[data-theme="darkblue"] .tabs,
+html[data-theme="darkblue"] .quick,
+html[data-theme="darkblue"] .metric-list > div,
+html[data-theme="darkblue"] .note,
+html[data-theme="darkblue"] .glass-soft,
+html[data-theme="darkblue"] .business-chip,
+html[data-theme="darkblue"] .profile {
+  background: var(--glass-bg) !important;
+  border-color: var(--glass-edge) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+  backdrop-filter: blur(24px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(130%) !important;
+}
+
+/* Sidebar */
+html[data-theme="darkblue"] .sidebar {
+  background: var(--sidebar-bg) !important;
+  border-color: var(--sidebar-border) !important;
+  color: var(--sidebar-text) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+}
+html[data-theme="darkblue"] .sidebar .brand,
+html[data-theme="darkblue"] .sidebar .nav a,
+html[data-theme="darkblue"] .sidebar .side-link {
+  color: var(--sidebar-text) !important;
+}
+html[data-theme="darkblue"] .nav a.active {
+  background: var(--nav-active-bg) !important;
+  border-color: var(--nav-active-border) !important;
+  color: var(--nav-active-text) !important;
+}
+html[data-theme="darkblue"] .nav a:hover {
+  background: var(--nav-hover-bg) !important;
+  transform: none !important;
+}
+
+/* Inputs and neutral controls */
+html[data-theme="darkblue"] input,
+html[data-theme="darkblue"] select,
+html[data-theme="darkblue"] textarea,
+html[data-theme="darkblue"] .secondary,
+html[data-theme="darkblue"] .ghost,
+html[data-theme="darkblue"] .icon-btn {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+html[data-theme="darkblue"] input:focus,
+html[data-theme="darkblue"] select:focus,
+html[data-theme="darkblue"] textarea:focus {
+  transform: none !important;
+  box-shadow: 0 0 0 3px var(--focus-ring), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+
+/* Primary action */
+html[data-theme="darkblue"] .primary {
+  background: var(--primary-button) !important;
+  color: var(--primary-button-text) !important;
+  border-color: transparent !important;
+}
+
+/* Auth */
+html[data-theme="darkblue"] .auth-hero {
+  background: var(--auth-hero-bg) !important;
+  border-color: var(--glass-edge) !important;
+}
+html[data-theme="darkblue"] .auth-action.secondary {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+
+/* Tables */
+html[data-theme="darkblue"] .data-table th {
+  background: var(--table-head-bg) !important;
+  color: var(--muted) !important;
+}
+html[data-theme="darkblue"] .data-table td {
+  color: var(--text) !important;
+}
+html[data-theme="darkblue"] .data-table tr:hover td {
+  background: transparent !important;
+}
+
+/* Text */
+html[data-theme="darkblue"] .page-head p,
+html[data-theme="darkblue"] .section-head p,
+html[data-theme="darkblue"] .kpi span,
+html[data-theme="darkblue"] .kpi small,
+html[data-theme="darkblue"] .muted,
+html[data-theme="darkblue"] label {
+  color: var(--muted) !important;
+}
+html[data-theme="darkblue"] .eyebrow {
+  color: var(--accent) !important;
+}
+
+/* Logo must remain transparent */
+html[data-theme="darkblue"] .logo-mark {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+html[data-theme="darkblue"] .logo-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* No hover lift / bounce. Only static color feedback. */
+html[data-theme="darkblue"] .card:hover,
+html[data-theme="darkblue"] .quick:hover,
+html[data-theme="darkblue"] .primary:hover,
+html[data-theme="darkblue"] .secondary:hover,
+html[data-theme="darkblue"] .ghost:hover,
+html[data-theme="darkblue"] .icon-btn:hover,
+html[data-theme="darkblue"] .profile:hover,
+html[data-theme="darkblue"] .auth-action:hover,
+html[data-theme="darkblue"] .auth-role-card:hover,
+html[data-theme="darkblue"] .side-link:hover {
+  transform: none !important;
+  filter: none !important;
+}
+
+
+html[data-theme="darkblue"] .pill,
+html[data-theme="darkblue"] .status {
+  border-color: rgba(134,195,255,.10) !important;
+}
+

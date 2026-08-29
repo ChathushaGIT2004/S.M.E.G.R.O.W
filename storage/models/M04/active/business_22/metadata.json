@@ -1,0 +1,17 @@
+{
+  "overall_factor": 0.9999995701197116,
+  "matched_products": [
+    "biscuits 200g",
+    "coconut oil 1l",
+    "dhal 1kg",
+    "milk powder 400g",
+    "samba rice 5kg",
+    "soap bar",
+    "sugar 1kg",
+    "tea 200g"
+  ],
+  "quality": 0.9,
+  "training_rows": 1921,
+  "training_data_until": "2026-08-21",
+  "trained_at_utc": "2026-08-21T14:03:47.567842+00:00"
+}

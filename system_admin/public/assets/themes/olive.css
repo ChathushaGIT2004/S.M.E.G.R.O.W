@@ -1,0 +1,187 @@
+/* SMEGROW theme: olive
+   Loaded dynamically by assets/js/theme.js.
+*/
+
+html[data-theme="olive"] {
+  --theme-color-scheme: dark;
+  --bg: #11150d;
+  --panel: rgba(31,39,23,.42);
+  --solid: rgba(38,48,28,.72);
+  --text: #f1f5e9;
+  --muted: #aeb99c;
+  --line: rgba(177,194,137,.11);
+  --primary: #7f9f45;
+  --primary2: #a9bd63;
+  --accent: #bccb79;
+  --good: #80ba72;
+  --warn: #d5b85e;
+  --bad: #e48778;
+  --glass-bg: rgba(34,44,25,.30);
+  --glass-edge: rgba(182,201,139,.14);
+  --glass-shadow: 0 18px 44px rgba(7,12,4,.34);
+  --glass-inner: inset 0 1px 0 rgba(222,232,196,.07);
+  --sidebar-bg: rgba(20,27,14,.68);
+  --sidebar-border: rgba(180,198,138,.12);
+  --sidebar-text: #eef3e4;
+  --input-bg: rgba(126,154,70,.055);
+  --input-border: rgba(184,202,141,.11);
+  --focus-ring: rgba(136,166,77,.16);
+  --primary-button: linear-gradient(135deg,#667f34,#94aa4f);
+  --primary-button-text: #ffffff;
+  --auth-hero-bg: rgba(19,26,13,.74);
+  --nav-active-bg: rgba(134,161,76,.14);
+  --nav-active-border: rgba(188,205,145,.15);
+  --nav-active-text: #ffffff;
+  --nav-hover-bg: rgba(215,226,191,.045);
+  --table-head-bg: rgba(41,53,29,.48);
+}
+
+html[data-theme="olive"],
+html[data-theme="olive"] body {
+  color-scheme: var(--theme-color-scheme);
+}
+
+html[data-theme="olive"] body {
+  background:
+    radial-gradient(circle at 14% 10%, rgba(115,143,58,.18), transparent 28%),
+    radial-gradient(circle at 86% 16%, rgba(161,181,91,.11), transparent 28%),
+    radial-gradient(circle at 64% 88%, rgba(75,95,40,.12), transparent 30%),
+    linear-gradient(145deg,#10150c,#182012 50%,#202a17) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="olive"] .card,
+html[data-theme="olive"] .topbar,
+html[data-theme="olive"] .modal,
+html[data-theme="olive"] .auth-card,
+html[data-theme="olive"] .filters,
+html[data-theme="olive"] .table-wrap,
+html[data-theme="olive"] .tabs,
+html[data-theme="olive"] .quick,
+html[data-theme="olive"] .metric-list > div,
+html[data-theme="olive"] .note,
+html[data-theme="olive"] .glass-soft,
+html[data-theme="olive"] .business-chip,
+html[data-theme="olive"] .profile {
+  background: var(--glass-bg) !important;
+  border-color: var(--glass-edge) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+  backdrop-filter: blur(24px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(130%) !important;
+}
+
+html[data-theme="olive"] .sidebar {
+  background: var(--sidebar-bg) !important;
+  border-color: var(--sidebar-border) !important;
+  color: var(--sidebar-text) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+}
+
+html[data-theme="olive"] .sidebar .brand,
+html[data-theme="olive"] .sidebar .nav a,
+html[data-theme="olive"] .sidebar .side-link {
+  color: var(--sidebar-text) !important;
+}
+
+html[data-theme="olive"] .nav a.active {
+  background: var(--nav-active-bg) !important;
+  border-color: var(--nav-active-border) !important;
+  color: var(--nav-active-text) !important;
+}
+
+html[data-theme="olive"] .nav a:hover {
+  background: var(--nav-hover-bg) !important;
+  transform: none !important;
+}
+
+html[data-theme="olive"] input,
+html[data-theme="olive"] select,
+html[data-theme="olive"] textarea,
+html[data-theme="olive"] .secondary,
+html[data-theme="olive"] .ghost,
+html[data-theme="olive"] .icon-btn {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="olive"] input:focus,
+html[data-theme="olive"] select:focus,
+html[data-theme="olive"] textarea:focus {
+  transform: none !important;
+  box-shadow: 0 0 0 3px var(--focus-ring), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+
+html[data-theme="olive"] .primary {
+  background: var(--primary-button) !important;
+  color: var(--primary-button-text) !important;
+  border-color: transparent !important;
+}
+
+html[data-theme="olive"] .auth-hero {
+  background: var(--auth-hero-bg) !important;
+  border-color: var(--glass-edge) !important;
+}
+
+html[data-theme="olive"] .auth-action.secondary {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+
+html[data-theme="olive"] .data-table th {
+  background: var(--table-head-bg) !important;
+  color: var(--muted) !important;
+}
+
+html[data-theme="olive"] .data-table td {
+  color: var(--text) !important;
+}
+
+html[data-theme="olive"] .data-table tr:hover td {
+  background: transparent !important;
+}
+
+html[data-theme="olive"] .page-head p,
+html[data-theme="olive"] .section-head p,
+html[data-theme="olive"] .kpi span,
+html[data-theme="olive"] .kpi small,
+html[data-theme="olive"] .muted,
+html[data-theme="olive"] label {
+  color: var(--muted) !important;
+}
+
+html[data-theme="olive"] .eyebrow {
+  color: var(--accent) !important;
+}
+
+html[data-theme="olive"] .logo-mark {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+html[data-theme="olive"] .logo-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+html[data-theme="olive"] .card:hover,
+html[data-theme="olive"] .quick:hover,
+html[data-theme="olive"] .primary:hover,
+html[data-theme="olive"] .secondary:hover,
+html[data-theme="olive"] .ghost:hover,
+html[data-theme="olive"] .icon-btn:hover,
+html[data-theme="olive"] .profile:hover,
+html[data-theme="olive"] .auth-action:hover,
+html[data-theme="olive"] .auth-role-card:hover,
+html[data-theme="olive"] .side-link:hover {
+  transform: none !important;
+  filter: none !important;
+}
+
+html[data-theme="olive"] .pill,
+html[data-theme="olive"] .status {
+  border-color: var(--glass-edge) !important;
+}

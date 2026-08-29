@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "name": "SMEGROW M14 Expense Dataset v1",
+      "path": "D:\\ICBT\\TOP UP\\Final project\\smegrow 2.0\\storage\\datasets\\M14\\raw\\SMEGROW_M14_Expense_Dataset_v1.xlsx",
+      "rows": 7500,
+      "source": "SMEGROW_M14_SYNTHETIC_V1",
+      "license": null
+    }
+  ]
+}

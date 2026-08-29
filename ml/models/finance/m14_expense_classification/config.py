@@ -1,0 +1,34 @@
+from ml.core.paths import model_manifest, model_artifact_dir
+
+MODEL_ID = "M14"
+MODEL_NAME = "SMEGROW Expense Classification Model"
+MODEL_VERSION = "1.0.0"
+ALGORITHM = "TFIDF_LOGISTIC_REGRESSION"
+
+MANIFEST = model_manifest(MODEL_ID)
+DATA_DIR = MANIFEST.parent
+ARTIFACT_DIR = model_artifact_dir(MODEL_ID)
+MODEL_FILE = ARTIFACT_DIR / "expense_classifier.joblib"
+METADATA_FILE = ARTIFACT_DIR / "metadata.json"
+METRICS_FILE = ARTIFACT_DIR / "metrics.json"
+SOURCES_FILE = ARTIFACT_DIR / "sources.json"
+
+CONFIRMATION_THRESHOLD = 0.78
+
+CATEGORIES = [
+    "INVENTORY_PURCHASE",
+    "TRANSPORTATION",
+    "UTILITIES",
+    "RENT",
+    "SALARY_PAYROLL",
+    "MAINTENANCE_REPAIR",
+    "MARKETING_ADVERTISING",
+    "OFFICE_ADMIN",
+    "PROFESSIONAL_SERVICES",
+    "BANK_FINANCE_CHARGES",
+    "TAX_GOVERNMENT_FEES",
+    "INSURANCE",
+    "EQUIPMENT_ASSET",
+    "COMMUNICATION_INTERNET",
+    "OTHER_OPERATING_EXPENSE",
+]

@@ -1,0 +1,29 @@
+{
+  "overall_factor": 1.0132011160220291,
+  "matched_products": [
+    "biscuits 200g",
+    "bottled water 1 5l",
+    "canned fish 425g",
+    "chilli powder 100g",
+    "coconut oil 1l",
+    "curry powder 100g",
+    "dhal 1kg",
+    "laundry powder 1kg",
+    "milk powder 400g",
+    "nadu rice 5kg",
+    "noodles pack",
+    "red raw rice 5kg",
+    "salt 1kg",
+    "samba rice 5kg",
+    "soap bar",
+    "soft drink 1 5l",
+    "sugar 1kg",
+    "tea 200g",
+    "toothpaste 120g",
+    "wheat flour 1kg"
+  ],
+  "quality": 0.9,
+  "training_rows": 4560,
+  "training_data_until": "2026-08-21",
+  "trained_at_utc": "2026-08-21T03:42:40.779478+00:00"
+}

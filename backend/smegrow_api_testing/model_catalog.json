@@ -1,0 +1,3282 @@
+{
+  "source_note": "Generated from SMEGROW 2.0 SQLAlchemy model files supplied by user.",
+  "external_references": {
+    "general_ledgers.account_id": 1
+  },
+  "modules": {
+    "activity_logs": {
+      "model_file": "activity_log.py",
+      "table": "activity_logs",
+      "endpoint": "/api/v1/activity-logs",
+      "id_field": "log_id",
+      "columns": [
+        {
+          "name": "log_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "business_user_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "action_type",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "module_type",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "action_description",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "entity_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "entity_type",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "old_value",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "new_value",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "action_status",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "failure_reason",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "session_token",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "device_info",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "ip_address",
+          "type": "String(45)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "ai_insights": {
+      "model_file": "ai_insight.py",
+      "table": "ai_insights",
+      "endpoint": "/api/v1/ai-insights",
+      "id_field": "prediction_id",
+      "columns": [
+        {
+          "name": "prediction_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "business_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "businesses.business_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "requested_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "prediction_type",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "module_type",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "entity_type",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "entity_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "title",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "description",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "prediction_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "period_start",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "period_end",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "forecast_period",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "predicted_value",
+          "type": "Numeric(18",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "predicted_unit",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "input_data",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "prediction_result",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "explanation",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "recommendations",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "confidence_score",
+          "type": "Numeric(6",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "risk_level",
+          "type": "String(30)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "model_name",
+          "type": "String(150)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "model_version",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "algorithm",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "model_metrics",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "status",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "failure_reason",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "is_active",
+          "type": "Boolean",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "generated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "expires_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "assets": {
+      "model_file": "asset.py",
+      "table": "assets",
+      "endpoint": "/api/v1/assets",
+      "id_field": "asset_id",
+      "columns": [
+        {
+          "name": "asset_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "business_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "businesses.business_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "asset_name",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "category",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "description",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "purchase_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "purchase_cost",
+          "type": "Numeric(15",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "current_value",
+          "type": "Numeric(15",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "depreciation_method",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "useful_life_years",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "status",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "auth_credentials": {
+      "model_file": "auth_credential.py",
+      "table": "auth_credentials",
+      "endpoint": "/api/v1/auth-credentials",
+      "id_field": "credential_id",
+      "columns": [
+        {
+          "name": "credential_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "business_user_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "password_hash",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "password_salt",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "is_primary",
+          "type": "Boolean",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "is_verified",
+          "type": "Boolean",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "last_login",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "failed_login_attempt",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "locked_until",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "businesses": {
+      "model_file": "business.py",
+      "table": "businesses",
+      "endpoint": "/api/v1/businesses",
+      "id_field": "business_id",
+      "columns": [
+        {
+          "name": "business_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "name",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "registration_no",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": true,
+          "default": false
+        },
+        {
+          "name": "address",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "contact_number",
+          "type": "String(30)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "email",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "website",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "industry",
+          "type": "String(150)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "status",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        }
+      ],
+      "api_available": true
+    },
+    "business_users": {
+      "model_file": "business_user.py",
+      "table": "business_users",
+      "endpoint": "/api/v1/business-users",
+      "id_field": "business_user_id",
+      "columns": [
+        {
+          "name": "business_user_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "user_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "users.user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "business_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "businesses.business_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "role",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "joined_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "resigned_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "pay_type",
+          "type": "String(30)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "pay_rate",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "status",
+          "type": "String(30)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "basic_salary",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "permission",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "customers": {
+      "model_file": "customer.py",
+      "table": "customers",
+      "endpoint": "/api/v1/customers",
+      "id_field": "customer_id",
+      "columns": [
+        {
+          "name": "customer_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "customer_name",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "contact_number",
+          "type": "String(30)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "address",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "email",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "expenses": {
+      "model_file": "expense.py",
+      "table": "expenses",
+      "endpoint": "/api/v1/expenses",
+      "id_field": "expense_id",
+      "columns": [
+        {
+          "name": "expense_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "expense_type",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "expense_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "expense_amount",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "expense_description",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "status",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        }
+      ],
+      "api_available": true
+    },
+    "feedbacks": {
+      "model_file": "feedback.py",
+      "table": "feedbacks",
+      "endpoint": "/api/v1/feedbacks",
+      "id_field": "feedback_id",
+      "columns": [
+        {
+          "name": "feedback_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "sales_document_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "sales_documents.document_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "rating",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "comment",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "submitted_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "general_ledgers": {
+      "model_file": "general_ledger.py",
+      "table": "general_ledgers",
+      "endpoint": null,
+      "id_field": "account_id",
+      "columns": [
+        {
+          "name": "account_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "account_code",
+          "type": "String(20)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": true,
+          "default": false
+        },
+        {
+          "name": "account_name",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "account_type",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "description",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "opening_balance",
+          "type": "Numeric(15",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        }
+      ],
+      "api_available": false
+    },
+    "inventories": {
+      "model_file": "inventory.py",
+      "table": "inventories",
+      "endpoint": "/api/v1/inventories",
+      "id_field": "inventory_id",
+      "columns": [
+        {
+          "name": "inventory_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "business_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "businesses.business_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "inventory_type",
+          "type": "String(30)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "name",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "description",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "serial_number",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": true,
+          "default": false
+        },
+        {
+          "name": "current_stock",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "reorder_level",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "price",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "production_recipe",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "status",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        }
+      ],
+      "api_available": true
+    },
+    "sales_document_lines": {
+      "model_file": "item.py",
+      "table": "sales_document_lines",
+      "endpoint": "/api/v1/sales-document-lines",
+      "id_field": "item_id",
+      "columns": [
+        {
+          "name": "item_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "sales_document_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "sales_documents.document_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "inventory_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "inventories.inventory_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "type",
+          "type": "String(30)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "quantity",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "unit_price",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "discount",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "subtotal",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "tax",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        }
+      ],
+      "api_available": true
+    },
+    "journal_entries": {
+      "model_file": "journal_entry.py",
+      "table": "journal_entries",
+      "endpoint": "/api/v1/journal-entries",
+      "id_field": "journal_id",
+      "columns": [
+        {
+          "name": "journal_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "business_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "businesses.business_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "entry_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "reference_type",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "reference_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "amount",
+          "type": "Numeric(15",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "is_auto_generated",
+          "type": "Boolean",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "journal_lines": {
+      "model_file": "journal_line.py",
+      "table": "journal_lines",
+      "endpoint": "/api/v1/journal-lines",
+      "id_field": "line_id",
+      "columns": [
+        {
+          "name": "line_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "journal_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "journal_entries.journal_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "account_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "general_ledgers.account_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "debit_amount",
+          "type": "Numeric(15",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "credit_amount",
+          "type": "Numeric(15",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "description",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "otp_verifications": {
+      "model_file": "otp_verification.py",
+      "table": "otp_verifications",
+      "endpoint": "/api/v1/otp-verifications",
+      "id_field": "otp_id",
+      "columns": [
+        {
+          "name": "otp_id",
+          "type": "BigInteger",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "user_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "users.user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "verification_type",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "destination",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "otp_hash",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "failed_attempts",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "max_attempts",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "is_verified",
+          "type": "Boolean",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "is_used",
+          "type": "Boolean",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "expires_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "verified_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "payrolls": {
+      "model_file": "payroll.py",
+      "table": "payrolls",
+      "endpoint": "/api/v1/payrolls",
+      "id_field": "payroll_id",
+      "columns": [
+        {
+          "name": "payroll_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "payperiod_start_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "payperiod_end_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "basic_pay",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "overtime_pay",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "attendance_pay",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "bonus_pay",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "commission_pay",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "deduction_pay",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "total_pay",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "generated_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "generated_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "payment_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "status",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "employee_requests": {
+      "model_file": "request_log.py",
+      "table": "request_logs",
+      "endpoint": "/api/v1/employee-requests",
+      "id_field": "request_id",
+      "columns": [
+        {
+          "name": "request_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "requested_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "request_type",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "title",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "description",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "start_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "end_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "requested_amount",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "status",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "reviewed_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "reviewed_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "review_notes",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "sales_documents": {
+      "model_file": "sales_document.py",
+      "table": "sales_documents",
+      "endpoint": "/api/v1/sales-documents",
+      "id_field": "document_id",
+      "columns": [
+        {
+          "name": "document_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "document_type",
+          "type": "String(30)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "document_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "customer_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "customers.customer_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "issued_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "expiry_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "sale_channel",
+          "type": "String(30)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "net_amount",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "tax_amount",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "discount_amount",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "gross_amount",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "paid_amount",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "remaining_amount",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "quotation_reference_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "sales_documents.document_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "stock_movements": {
+      "model_file": "stock_movement.py",
+      "table": "stock_movements",
+      "endpoint": "/api/v1/stock-movements",
+      "id_field": "movement_id",
+      "columns": [
+        {
+          "name": "movement_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "inventory_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "inventories.inventory_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "movement_type",
+          "type": "String(30)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "source_type",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "stock_amount",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "available_stock",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "unit_cost",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "reference_type",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "reference_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "movement_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "supplier_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "suppliers.supplier_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "remarks",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "subscriptions": {
+      "model_file": "subscription.py",
+      "table": "subscriptions",
+      "endpoint": "/api/v1/subscriptions",
+      "id_field": "subscription_id",
+      "columns": [
+        {
+          "name": "subscription_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "business_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "businesses.business_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "plan_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "subscription_plans.plan_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "start_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "end_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "status",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "subscription_plans": {
+      "model_file": "subscription_plan.py",
+      "table": "subscription_plans",
+      "endpoint": "/api/v1/subscription-plans",
+      "id_field": "plan_id",
+      "columns": [
+        {
+          "name": "plan_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "plan_name",
+          "type": "String(150)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "plan_description",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "planfeatures",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "planpricing",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "suppliers": {
+      "model_file": "supplier.py",
+      "table": "suppliers",
+      "endpoint": "/api/v1/suppliers",
+      "id_field": "supplier_id",
+      "columns": [
+        {
+          "name": "supplier_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "supplier_name",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "category",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "contact_person",
+          "type": "String(150)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "contact_number",
+          "type": "String(30)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "email",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "address",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "taxes": {
+      "model_file": "tax.py",
+      "table": "taxes",
+      "endpoint": "/api/v1/taxes",
+      "id_field": "tax_id",
+      "columns": [
+        {
+          "name": "tax_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "tax_name",
+          "type": "String(150)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "tax_code",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": true,
+          "default": false
+        },
+        {
+          "name": "tax_type",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "description",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "applicable_to",
+          "type": "String(100)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "is_active",
+          "type": "Boolean",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "users.user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "tax_version",
+          "type": "JSONB",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "tax_payment_records": {
+      "model_file": "tax_payment_record.py",
+      "table": "tax_payment_records",
+      "endpoint": "/api/v1/tax-payment-records",
+      "id_field": "record_id",
+      "columns": [
+        {
+          "name": "record_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "business_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "businesses.business_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "tax_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": "taxes.tax_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "tax_rate_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "period_start",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "period_end",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "amount_due",
+          "type": "Numeric(15",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "amount_paid",
+          "type": "Numeric(15",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "due_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "payment_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "status",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "auto_generated",
+          "type": "Boolean",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        },
+        {
+          "name": "created_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "financial_transactions": {
+      "model_file": "transaction.py",
+      "table": "transactions",
+      "endpoint": "/api/v1/financial-transactions",
+      "id_field": "transaction_id",
+      "columns": [
+        {
+          "name": "transaction_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "transaction_type",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "transaction_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "transaction_method",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "transaction_amount",
+          "type": "Numeric(10",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "transaction_purpose",
+          "type": "String(255)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "reference_type",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "reference_id",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "description",
+          "type": "Text",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_at",
+          "type": "DateTime(timezone=True)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": true,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "created_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "updated_by",
+          "type": "Integer",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": "business_users.business_user_id",
+          "unique": false,
+          "default": false
+        }
+      ],
+      "api_available": true
+    },
+    "users": {
+      "model_file": "user.py",
+      "table": "users",
+      "endpoint": "/api/v1/users",
+      "id_field": "user_id",
+      "columns": [
+        {
+          "name": "user_id",
+          "type": "Integer",
+          "primary_key": true,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "name",
+          "type": "String",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "nic",
+          "type": "String",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": true,
+          "default": false
+        },
+        {
+          "name": "dob",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "email",
+          "type": "String",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": true,
+          "default": false
+        },
+        {
+          "name": "bank_acc_no",
+          "type": "String",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "joined_date",
+          "type": "Date",
+          "primary_key": false,
+          "nullable": true,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": false
+        },
+        {
+          "name": "status",
+          "type": "String(50)",
+          "primary_key": false,
+          "nullable": false,
+          "server_default": false,
+          "foreign_key": null,
+          "unique": false,
+          "default": true
+        }
+      ],
+      "api_available": true
+    }
+  }
+}

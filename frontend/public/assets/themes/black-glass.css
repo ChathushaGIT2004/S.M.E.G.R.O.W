@@ -1,0 +1,192 @@
+/* SMEGROW theme: black
+   Loaded dynamically by assets/js/theme.js.
+   Edit this file freely without touching app.css.
+*/
+
+html[data-theme="black"] {
+  --theme-color-scheme: dark;
+  --bg: #050607;
+  --panel: rgba(17,19,22,.38);
+  --solid: rgba(20,23,27,.72);
+  --text: #f2f5f7;
+  --muted: #929ba5;
+  --line: rgba(255,255,255,.075);
+  --primary: #d7dde5;
+  --primary2: #8e99a8;
+  --accent: #f2f5f7;
+  --good: #79d69f;
+  --warn: #efbd67;
+  --bad: #ff8f8f;
+  --glass-bg: rgba(18,20,23,.24);
+  --glass-edge: rgba(255,255,255,.085);
+  --glass-shadow: 0 16px 42px rgba(0,0,0,.30);
+  --glass-inner: inset 0 1px 0 rgba(255,255,255,.05);
+  --sidebar-bg: rgba(8,9,11,.60);
+  --sidebar-border: rgba(255,255,255,.07);
+  --sidebar-text: #eef2f5;
+  --input-bg: rgba(255,255,255,.03);
+  --input-border: rgba(255,255,255,.075);
+  --focus-ring: rgba(255,255,255,.055);
+  --primary-button: linear-gradient(135deg,#e7ebef,#a4adb9);
+  --primary-button-text: #07090c;
+  --auth-hero-bg: rgba(4,5,7,.72);
+  --nav-active-bg: rgba(255,255,255,.06);
+  --nav-active-border: rgba(255,255,255,.08);
+  --nav-active-text: #ffffff;
+  --nav-hover-bg: rgba(255,255,255,.035);
+  --table-head-bg: rgba(255,255,255,.035);
+}
+
+html[data-theme="black"],
+html[data-theme="black"] body {
+  color-scheme: var(--theme-color-scheme);
+}
+
+html[data-theme="black"] body {
+  background: radial-gradient(circle at 12% 10%,rgba(255,255,255,.026),transparent 24%),
+    radial-gradient(circle at 84% 16%,rgba(255,255,255,.018),transparent 28%),
+    #050607 !important;
+  color: var(--text) !important;
+}
+
+/* Main glass panes */
+html[data-theme="black"] .card,
+html[data-theme="black"] .topbar,
+html[data-theme="black"] .modal,
+html[data-theme="black"] .auth-card,
+html[data-theme="black"] .filters,
+html[data-theme="black"] .table-wrap,
+html[data-theme="black"] .tabs,
+html[data-theme="black"] .quick,
+html[data-theme="black"] .metric-list > div,
+html[data-theme="black"] .note,
+html[data-theme="black"] .glass-soft,
+html[data-theme="black"] .business-chip,
+html[data-theme="black"] .profile {
+  background: var(--glass-bg) !important;
+  border-color: var(--glass-edge) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+  backdrop-filter: blur(24px) saturate(130%) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(130%) !important;
+}
+
+/* Sidebar */
+html[data-theme="black"] .sidebar {
+  background: var(--sidebar-bg) !important;
+  border-color: var(--sidebar-border) !important;
+  color: var(--sidebar-text) !important;
+  box-shadow: var(--glass-shadow), var(--glass-inner) !important;
+}
+html[data-theme="black"] .sidebar .brand,
+html[data-theme="black"] .sidebar .nav a,
+html[data-theme="black"] .sidebar .side-link {
+  color: var(--sidebar-text) !important;
+}
+html[data-theme="black"] .nav a.active {
+  background: var(--nav-active-bg) !important;
+  border-color: var(--nav-active-border) !important;
+  color: var(--nav-active-text) !important;
+}
+html[data-theme="black"] .nav a:hover {
+  background: var(--nav-hover-bg) !important;
+  transform: none !important;
+}
+
+/* Inputs and neutral controls */
+html[data-theme="black"] input,
+html[data-theme="black"] select,
+html[data-theme="black"] textarea,
+html[data-theme="black"] .secondary,
+html[data-theme="black"] .ghost,
+html[data-theme="black"] .icon-btn {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+html[data-theme="black"] input:focus,
+html[data-theme="black"] select:focus,
+html[data-theme="black"] textarea:focus {
+  transform: none !important;
+  box-shadow: 0 0 0 3px var(--focus-ring), inset 0 1px 0 rgba(255,255,255,.08) !important;
+}
+
+/* Primary action */
+html[data-theme="black"] .primary {
+  background: var(--primary-button) !important;
+  color: var(--primary-button-text) !important;
+  border-color: transparent !important;
+}
+
+/* Auth */
+html[data-theme="black"] .auth-hero {
+  background: var(--auth-hero-bg) !important;
+  border-color: var(--glass-edge) !important;
+}
+html[data-theme="black"] .auth-action.secondary {
+  background: var(--input-bg) !important;
+  border-color: var(--input-border) !important;
+  color: var(--text) !important;
+}
+
+/* Tables */
+html[data-theme="black"] .data-table th {
+  background: var(--table-head-bg) !important;
+  color: var(--muted) !important;
+}
+html[data-theme="black"] .data-table td {
+  color: var(--text) !important;
+}
+html[data-theme="black"] .data-table tr:hover td {
+  background: transparent !important;
+}
+
+/* Text */
+html[data-theme="black"] .page-head p,
+html[data-theme="black"] .section-head p,
+html[data-theme="black"] .kpi span,
+html[data-theme="black"] .kpi small,
+html[data-theme="black"] .muted,
+html[data-theme="black"] label {
+  color: var(--muted) !important;
+}
+html[data-theme="black"] .eyebrow {
+  color: var(--accent) !important;
+}
+
+/* Logo must remain transparent */
+html[data-theme="black"] .logo-mark {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+html[data-theme="black"] .logo-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* No hover lift / bounce. Only static color feedback. */
+html[data-theme="black"] .card:hover,
+html[data-theme="black"] .quick:hover,
+html[data-theme="black"] .primary:hover,
+html[data-theme="black"] .secondary:hover,
+html[data-theme="black"] .ghost:hover,
+html[data-theme="black"] .icon-btn:hover,
+html[data-theme="black"] .profile:hover,
+html[data-theme="black"] .auth-action:hover,
+html[data-theme="black"] .auth-role-card:hover,
+html[data-theme="black"] .side-link:hover {
+  transform: none !important;
+  filter: none !important;
+}
+
+
+/* Apple-like black pane: neutral, low-saturation transparency. */
+html[data-theme="black"] .card,
+html[data-theme="black"] .topbar,
+html[data-theme="black"] .modal,
+html[data-theme="black"] .auth-card {
+  backdrop-filter: blur(28px) saturate(115%) !important;
+  -webkit-backdrop-filter: blur(28px) saturate(115%) !important;
+}
+

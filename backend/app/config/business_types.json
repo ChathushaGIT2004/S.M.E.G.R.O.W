@@ -1,0 +1,323 @@
+{
+  "version": 1,
+  "catalog_name": "SMEGROW Business Type Catalog",
+  "description": "Canonical SME business categories used by business registration and ML category normalization. The code stored in businesses.industry must be one of the trained category codes below.",
+  "usage": {
+    "database_field": "businesses.industry",
+    "registration_value": "business_type.code",
+    "ml_category_field": "business_category",
+    "primary_trained_model": "M02_GLOBAL_MULTI_CATEGORY_SALES_PATTERN",
+    "trained_category_count": 12,
+    "rule": "Display label/description/examples to users, but store and send only the canonical code."
+  },
+  "groups": [
+    {
+      "key": "RETAIL_CONSUMER",
+      "label": "Retail & Consumer Goods",
+      "description": "Shops and SMEs mainly selling consumer products or household goods.",
+      "business_types": [
+        {
+          "code": "FOOD_GROCERIES",
+          "label": "Food & Groceries",
+          "short_label": "Groceries",
+          "description": "Grocery, mini-mart and general food retail businesses.",
+          "examples": [
+            "Grocery shop",
+            "Mini mart",
+            "Food retail store",
+            "Beverage & snack shop"
+          ],
+          "aliases": [
+            "food",
+            "grocery",
+            "groceries",
+            "retail grocery",
+            "supermarket",
+            "food retail",
+            "beverage shop",
+            "snack store"
+          ],
+          "trained": true,
+          "trained_models": [
+            "M02"
+          ]
+        },
+        {
+          "code": "CLOTHING_FOOTWEAR",
+          "label": "Clothing & Footwear",
+          "short_label": "Clothing",
+          "description": "Retail or small-scale businesses focused on apparel, garments and footwear.",
+          "examples": [
+            "Clothing store",
+            "Footwear shop",
+            "Garment retail",
+            "Fashion boutique"
+          ],
+          "aliases": [
+            "clothing",
+            "garment",
+            "footwear",
+            "fashion",
+            "apparel",
+            "clothing store",
+            "footwear shop"
+          ],
+          "trained": true,
+          "trained_models": [
+            "M02"
+          ]
+        },
+        {
+          "code": "HEALTH_PERSONAL_CARE",
+          "label": "Health & Personal Care",
+          "short_label": "Health & Care",
+          "description": "Health, pharmacy, cosmetics and personal-care retail businesses.",
+          "examples": [
+            "Pharmacy",
+            "Personal care shop",
+            "Cosmetics store",
+            "Health products shop"
+          ],
+          "aliases": [
+            "health",
+            "pharmacy",
+            "personal care",
+            "cosmetics",
+            "health products",
+            "cosmetics and beauty"
+          ],
+          "trained": true,
+          "trained_models": [
+            "M02"
+          ]
+        },
+        {
+          "code": "HOUSEHOLD_ESSENTIALS",
+          "label": "Household Essentials",
+          "short_label": "Household",
+          "description": "Retail businesses selling common household and daily-use items.",
+          "examples": [
+            "Household essentials store",
+            "Home goods shop",
+            "Daily needs shop"
+          ],
+          "aliases": [
+            "household",
+            "household essentials",
+            "home goods",
+            "daily essentials"
+          ],
+          "trained": true,
+          "trained_models": [
+            "M02"
+          ]
+        },
+        {
+          "code": "MOBILE_ELECTRONICS",
+          "label": "Mobile & Electronics",
+          "short_label": "Electronics",
+          "description": "Mobile phone, accessories and consumer electronics businesses.",
+          "examples": [
+            "Mobile phone shop",
+            "Electronics store",
+            "Accessories shop"
+          ],
+          "aliases": [
+            "mobile",
+            "electronics",
+            "mobile & electronics",
+            "mobile and electronics",
+            "phone shop",
+            "electronics shop"
+          ],
+          "trained": true,
+          "trained_models": [
+            "M02"
+          ]
+        },
+        {
+          "code": "HARDWARE_CONSTRUCTION",
+          "label": "Hardware & Construction Supplies",
+          "short_label": "Hardware",
+          "description": "Hardware, tools, building materials and construction-supply businesses.",
+          "examples": [
+            "Hardware store",
+            "Building-material shop",
+            "Construction supplies",
+            "Tool shop"
+          ],
+          "aliases": [
+            "hardware",
+            "construction",
+            "building materials",
+            "construction supplies",
+            "hardware store"
+          ],
+          "trained": true,
+          "trained_models": [
+            "M02"
+          ]
+        },
+        {
+          "code": "EDUCATION_STATIONERY",
+          "label": "Education, Books & Stationery",
+          "short_label": "Education & Stationery",
+          "description": "Bookshops, stationery businesses and education-related SMEs.",
+          "examples": [
+            "Bookshop",
+            "Stationery store",
+            "Tuition centre",
+            "Education service"
+          ],
+          "aliases": [
+            "education",
+            "stationery",
+            "tuition",
+            "bookshop",
+            "books",
+            "education service",
+            "stationery store"
+          ],
+          "trained": true,
+          "trained_models": [
+            "M02"
+          ]
+        },
+        {
+          "code": "HOME_FURNITURE",
+          "label": "Home & Furniture",
+          "short_label": "Furniture",
+          "description": "Furniture retail, home furnishing and related small-scale businesses.",
+          "examples": [
+            "Furniture store",
+            "Furniture workshop",
+            "Home furnishing shop"
+          ],
+          "aliases": [
+            "furniture",
+            "home furniture",
+            "furniture store",
+            "furniture manufacturing",
+            "home furnishing"
+          ],
+          "trained": true,
+          "trained_models": [
+            "M02"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "SERVICES",
+      "label": "Services",
+      "description": "SMEs where the main value is a service rather than only a physical product.",
+      "business_types": [
+        {
+          "code": "VEHICLE_TRANSPORT_SERVICES",
+          "label": "Vehicle & Transport Services",
+          "short_label": "Vehicle Services",
+          "description": "Vehicle repair, garage, automotive and transport-service businesses.",
+          "examples": [
+            "Vehicle repair garage",
+            "Motorcycle repair",
+            "Auto service centre",
+            "Transport service"
+          ],
+          "aliases": [
+            "vehicle",
+            "garage",
+            "automotive",
+            "vehicle repair",
+            "transport",
+            "transport service",
+            "motor repair"
+          ],
+          "trained": true,
+          "trained_models": [
+            "M02"
+          ]
+        },
+        {
+          "code": "BEAUTY_GROOMING",
+          "label": "Beauty & Grooming",
+          "short_label": "Beauty",
+          "description": "Beauty, salon, barbering and grooming service businesses.",
+          "examples": [
+            "Beauty salon",
+            "Barber shop",
+            "Hair salon",
+            "Grooming service"
+          ],
+          "aliases": [
+            "beauty",
+            "salon",
+            "grooming",
+            "barber",
+            "beauty salon",
+            "hair salon"
+          ],
+          "trained": true,
+          "trained_models": [
+            "M02"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "FOOD_PRODUCTION",
+      "label": "Food Production & Prepared Food",
+      "description": "Food manufacturing, processing and prepared-food SMEs represented in the trained sales data.",
+      "business_types": [
+        {
+          "code": "BAKERY_PREPARED_FOOD",
+          "label": "Bakery & Prepared Food",
+          "short_label": "Bakery & Food",
+          "description": "Bakeries, snack producers, prepared-food sellers and similar food SMEs.",
+          "examples": [
+            "Bakery",
+            "Snack production",
+            "Prepared-food shop",
+            "Small restaurant"
+          ],
+          "aliases": [
+            "bakery",
+            "prepared food",
+            "restaurant",
+            "snack production",
+            "bakery and snack",
+            "food preparation"
+          ],
+          "trained": true,
+          "trained_models": [
+            "M02"
+          ]
+        },
+        {
+          "code": "SPICE_FOOD_MANUFACTURING",
+          "label": "Spice & Food Manufacturing",
+          "short_label": "Spice Manufacturing",
+          "description": "Spice production, food processing and related small-scale manufacturing businesses.",
+          "examples": [
+            "Spice production",
+            "Chilli powder manufacturing",
+            "Curry powder production",
+            "Food processing"
+          ],
+          "aliases": [
+            "spice",
+            "spices",
+            "food manufacturing",
+            "spice manufacturing",
+            "spice production",
+            "food processing",
+            "SPICE_MANUFACTURING"
+          ],
+          "trained": true,
+          "trained_models": [
+            "M02"
+          ]
+        }
+      ]
+    }
+  ]
+}

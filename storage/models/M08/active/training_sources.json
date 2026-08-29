@@ -1,0 +1,27 @@
+{
+  "sources": [
+    {
+      "id": "example_global_sales",
+      "name": "Example Global Sales Dataset",
+      "file": "raw/Sri_Lanka_SME_Sales_Dataset_2016_2025.xlsx",
+      "rows_loaded": 90153,
+      "categories": [
+        "BAKERY_PREPARED_FOOD",
+        "BEAUTY_GROOMING",
+        "CLOTHING_FOOTWEAR",
+        "EDUCATION_STATIONERY",
+        "FOOD_GROCERIES",
+        "HARDWARE_CONSTRUCTION",
+        "HEALTH_PERSONAL_CARE",
+        "HOME_FURNITURE",
+        "HOUSEHOLD_ESSENTIALS",
+        "MOBILE_ELECTRONICS",
+        "SPICE_FOOD_MANUFACTURING",
+        "VEHICLE_TRANSPORT_SERVICES"
+      ],
+      "source_business_count": 240,
+      "date_start": "2016-01-01",
+      "date_end": "2025-12-31"
+    }
+  ]
+}

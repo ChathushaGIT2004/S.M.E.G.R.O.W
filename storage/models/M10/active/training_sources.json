@@ -1,0 +1,10 @@
+{
+  "sources": [
+    {
+      "id": "feedback_sentiment_training 2",
+      "name": "customer_reviews_training",
+      "file": "raw/customer_reviews_training.csv",
+      "rows": 1000000
+    }
+  ]
+}

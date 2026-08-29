@@ -1,0 +1,143 @@
+/* ================================================================
+   SMEGROW responsive business workspace refinements
+   Landing page intentionally excluded.
+   ================================================================ */
+
+body:not(.landing-page){overflow-x:hidden}
+body:not(.landing-page) .main{min-width:0;overflow:clip}
+body:not(.landing-page) .content{
+  width:100%;
+  max-width:1720px;
+  margin-inline:auto;
+  box-sizing:border-box;
+}
+body:not(.landing-page) #pageRoot{min-width:0}
+body:not(.landing-page) .page-head{gap:14px;flex-wrap:wrap}
+body:not(.landing-page) .page-head>div{min-width:0}
+body:not(.landing-page) .page-head h2{overflow-wrap:anywhere}
+body:not(.landing-page) .section-head{gap:12px;flex-wrap:wrap}
+body:not(.landing-page) .card{min-width:0}
+body:not(.landing-page) .table-wrap{max-width:100%;overflow:auto;overscroll-behavior-inline:contain}
+body:not(.landing-page) table{max-width:100%}
+body:not(.landing-page) .form-grid>*{min-width:0}
+body:not(.landing-page) input,
+body:not(.landing-page) select,
+body:not(.landing-page) textarea{min-width:0;max-width:100%;box-sizing:border-box}
+
+/* Native select popup readability — explicitly themed for all 3 themes. */
+body:not(.landing-page) select{
+  color:var(--text)!important;
+  background-color:var(--input-bg,var(--solid))!important;
+  -webkit-text-fill-color:var(--text);
+}
+html[data-theme="white"] body:not(.landing-page) select{color-scheme:light}
+html[data-theme="white"] body:not(.landing-page) select option,
+html[data-theme="white"] body:not(.landing-page) select optgroup{
+  background:#ffffff!important;
+  color:#111318!important;
+}
+html[data-theme="black"] body:not(.landing-page) select{color-scheme:dark}
+html[data-theme="black"] body:not(.landing-page) select option,
+html[data-theme="black"] body:not(.landing-page) select optgroup{
+  background:#15171b!important;
+  color:#f5f5f7!important;
+}
+html[data-theme="blue"] body:not(.landing-page) select{color-scheme:dark}
+html[data-theme="blue"] body:not(.landing-page) select option,
+html[data-theme="blue"] body:not(.landing-page) select optgroup{
+  background:#0d2137!important;
+  color:#f2f8ff!important;
+}
+body:not(.landing-page) select option:checked{
+  background:var(--primary)!important;
+  color:#fff!important;
+}
+
+/* ---------------------------------------------------------------
+   Finance: one clear primary workspace + compact secondary rail.
+   --------------------------------------------------------------- */
+body[data-page="finance"] .content{max-width:1480px}
+body[data-page="finance"] .finance-workspace{
+  display:grid;
+  grid-template-columns:minmax(0,1.65fr) minmax(310px,.72fr);
+  gap:14px;
+  align-items:start;
+  margin-top:14px;
+}
+body[data-page="finance"] .finance-primary,
+body[data-page="finance"] .finance-secondary,
+body[data-page="finance"] #transactions,
+body[data-page="finance"] #capital,
+body[data-page="finance"] #loans{min-width:0}
+body[data-page="finance"] .finance-secondary{display:grid;gap:14px}
+body[data-page="finance"] #transactions .card{min-height:100%}
+body[data-page="finance"] #transactions .table-wrap{overflow:auto}
+body[data-page="finance"] #transactions table{min-width:650px}
+body[data-page="finance"] #capital table,
+body[data-page="finance"] #loans table{min-width:520px}
+body[data-page="finance"] #capital .table-wrap,
+body[data-page="finance"] #loans .table-wrap{overflow:auto}
+
+/* More adaptive KPI rows across business pages. */
+body:not(.landing-page) .kpi-grid,
+body:not(.landing-page) .grid.k4{
+  grid-template-columns:repeat(4,minmax(0,1fr));
+}
+
+@media(max-width:1360px){
+  body:not(.landing-page) .topbar{margin-inline:14px}
+  body:not(.landing-page) .content{padding-inline:14px}
+  body[data-page="finance"] .finance-workspace{grid-template-columns:minmax(0,1.45fr) minmax(300px,.75fr)}
+}
+
+@media(max-width:1180px){
+  body:not(.landing-page) .grid.k4,
+  body:not(.landing-page) .kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  body[data-page="finance"] .finance-workspace{grid-template-columns:1fr}
+  body[data-page="finance"] .finance-secondary{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media(max-width:960px){
+  body:not(.landing-page) .top-actions{gap:7px}
+  body:not(.landing-page) .topbar{padding:11px 12px}
+  body:not(.landing-page) .topbar h1{font-size:17px}
+  body:not(.landing-page) .pill{display:none}
+  body:not(.landing-page) .page-head{align-items:flex-start}
+  body:not(.landing-page) .page-head>div:last-child{width:100%;display:flex;gap:8px;flex-wrap:wrap}
+}
+
+@media(max-width:760px){
+  body:not(.landing-page) .content{padding-inline:10px}
+  body:not(.landing-page) .topbar{margin-inline:10px}
+  body:not(.landing-page) .grid.k4,
+  body:not(.landing-page) .grid.k3,
+  body:not(.landing-page) .grid.k2,
+  body:not(.landing-page) .kpi-grid{grid-template-columns:1fr}
+  body[data-page="finance"] .finance-secondary{grid-template-columns:1fr}
+  body[data-page="finance"] #transactions table{min-width:590px}
+  body:not(.landing-page) .form-actions{display:grid;grid-template-columns:1fr}
+  body:not(.landing-page) .form-actions button{width:100%}
+  body:not(.landing-page) .modal{width:min(100%,calc(100vw - 18px));max-height:calc(100dvh - 18px)}
+}
+
+@media(max-width:460px){
+  body:not(.landing-page) .topbar{border-radius:16px!important}
+  body:not(.landing-page) .top-left{min-width:0}
+  body:not(.landing-page) .top-left>div{min-width:0}
+  body:not(.landing-page) .topbar h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:54vw}
+  body:not(.landing-page) .icon-btn{width:36px;height:36px}
+  body:not(.landing-page) .card{padding:14px!important;border-radius:18px!important}
+}
+
+/* Compact secondary finance records — prevents side panels becoming wide tables. */
+.finance-mini-list{display:grid;gap:8px}
+.finance-mini-row{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:11px 12px;border:1px solid var(--line);border-radius:14px;
+  background:color-mix(in srgb,var(--glass-bg-soft,var(--panel)) 72%,transparent);
+}
+.finance-mini-row>div{min-width:0;display:grid;gap:2px}
+.finance-mini-row span,.finance-mini-row small{color:var(--muted);font-size:.72rem}
+.finance-mini-row strong{font-size:.95rem;overflow-wrap:anywhere}
+.finance-loan-row>div small{margin-top:2px}
+@media(max-width:460px){.finance-mini-row{align-items:flex-start;flex-direction:column}.finance-loan-row .status{align-self:flex-start}}

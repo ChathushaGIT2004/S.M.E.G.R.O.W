@@ -1,0 +1,113 @@
+{
+  "sources": [
+    {
+      "id": "amazon_reviews",
+      "path": "D:\\ICBT\\TOP UP\\Final project\\smegrow 2.0\\backend\\app\\ml\\feedback_sentiment\\data\\raw\\amazon_reviews.csv",
+      "raw_rows": 4915,
+      "usable_rows": 4912,
+      "class_counts": {
+        "POSITIVE": 4446,
+        "NEGATIVE": 324,
+        "NEUTRAL": 142
+      }
+    },
+    {
+      "id": "womens_clothing_reviews",
+      "path": "D:\\ICBT\\TOP UP\\Final project\\smegrow 2.0\\backend\\app\\ml\\feedback_sentiment\\data\\raw\\womens_clothing_reviews.csv",
+      "raw_rows": 23486,
+      "usable_rows": 22634,
+      "class_counts": {
+        "POSITIVE": 17442,
+        "NEUTRAL": 2823,
+        "NEGATIVE": 2369
+      }
+    },
+    {
+      "id": "beauty_reviews",
+      "path": "D:\\ICBT\\TOP UP\\Final project\\smegrow 2.0\\backend\\app\\ml\\feedback_sentiment\\data\\raw\\beauty_reviews.csv",
+      "raw_rows": 602130,
+      "usable_rows": 238010,
+      "class_counts": {
+        "POSITIVE": 150000,
+        "NEGATIVE": 51635,
+        "NEUTRAL": 36375
+      }
+    },
+    {
+      "id": "beauty_reviews 2",
+      "path": "D:\\ICBT\\TOP UP\\Final project\\smegrow 2.0\\backend\\app\\ml\\feedback_sentiment\\data\\raw\\reviews_0-250.csv",
+      "raw_rows": 602130,
+      "usable_rows": 238010,
+      "class_counts": {
+        "POSITIVE": 150000,
+        "NEGATIVE": 51635,
+        "NEUTRAL": 36375
+      }
+    },
+    {
+      "id": "beauty_reviews 2",
+      "path": "D:\\ICBT\\TOP UP\\Final project\\smegrow 2.0\\backend\\app\\ml\\feedback_sentiment\\data\\raw\\reviews_0-250.csv",
+      "raw_rows": 602130,
+      "usable_rows": 238010,
+      "class_counts": {
+        "POSITIVE": 150000,
+        "NEGATIVE": 51635,
+        "NEUTRAL": 36375
+      }
+    },
+    {
+      "id": "beauty_reviews 3",
+      "path": "D:\\ICBT\\TOP UP\\Final project\\smegrow 2.0\\backend\\app\\ml\\feedback_sentiment\\data\\raw\\reviews_250-500.csv",
+      "raw_rows": 206725,
+      "usable_rows": 187225,
+      "class_counts": {
+        "POSITIVE": 152049,
+        "NEGATIVE": 19825,
+        "NEUTRAL": 15351
+      }
+    },
+    {
+      "id": "beauty_reviews 4",
+      "path": "D:\\ICBT\\TOP UP\\Final project\\smegrow 2.0\\backend\\app\\ml\\feedback_sentiment\\data\\raw\\reviews_500-750.csv",
+      "raw_rows": 116262,
+      "usable_rows": 110403,
+      "class_counts": {
+        "POSITIVE": 90545,
+        "NEGATIVE": 11587,
+        "NEUTRAL": 8271
+      }
+    },
+    {
+      "id": "beauty_reviews 5",
+      "path": "D:\\ICBT\\TOP UP\\Final project\\smegrow 2.0\\backend\\app\\ml\\feedback_sentiment\\data\\raw\\reviews_750-1250.csv",
+      "raw_rows": 119317,
+      "usable_rows": 115966,
+      "class_counts": {
+        "POSITIVE": 96905,
+        "NEGATIVE": 11019,
+        "NEUTRAL": 8042
+      }
+    },
+    {
+      "id": "beauty_reviews 6",
+      "path": "D:\\ICBT\\TOP UP\\Final project\\smegrow 2.0\\backend\\app\\ml\\feedback_sentiment\\data\\raw\\reviews_1250-end.csv",
+      "raw_rows": 49977,
+      "usable_rows": 49394,
+      "class_counts": {
+        "POSITIVE": 39059,
+        "NEGATIVE": 6600,
+        "NEUTRAL": 3735
+      }
+    },
+    {
+      "combined_rows_before_balance": 1204564,
+      "cross_source_duplicates_removed": 477267,
+      "final_training_rows": 223869,
+      "final_class_counts": {
+        "POSITIVE": 74623,
+        "NEGATIVE": 74623,
+        "NEUTRAL": 74623
+      }
+    }
+  ]
+}
